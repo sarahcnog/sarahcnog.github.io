@@ -27,6 +27,7 @@ body {
   gap: 20px;
   border-bottom: 1px solid #eceef0;
 }
+.highlight-card p { margin: 0; font-size: 14px; line-height: 1.35; color: #555B60; }
 .back-link { display: inline-flex; align-items: center; gap: 10px; color: #20252a; text-decoration: none; font-size: 14px; font-weight: 500; transition: color .2s; }
 .back-link:hover { color: #9a7a08; }
 .back-arrow { font-size: 21px; line-height: 1; }
@@ -113,6 +114,7 @@ body {
 }
 .footer > small { display: block; text-align: center; color: #85898d; font-size: 15px; letter-spacing: .01em; margin: 0; }
 @media (max-width: 760px) {
+  .screen-highlights { grid-template-columns: repeat(2, 1fr); gap: 12px;  }
   .site-header { min-height: 52px; padding: 8px 16px; }
   .back-link { font-size: 12px; gap: 6px; }
   .back-arrow { font-size: 18px; }
@@ -141,25 +143,3 @@ body {
   .footer > small { font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
-
-.highlight-card p {
-  margin: 0;
-  font-size: 14px;
-  line-height: 1.35;
-  color: #555B60;
-}
-
-/* RESPONSIVIDADE */
-
-@media (max-width: 760px) {
-  .screen-highlights {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-  }
-}
-
-@media (max-width: 420px) {
-  .screen-highlights {
-    grid-template-columns: 1fr;
-  }
-}
