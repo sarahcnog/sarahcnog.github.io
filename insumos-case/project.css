@@ -141,3 +141,25 @@ body {
   .footer > small { font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+
+.highlight-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.35;
+  color: #555B60;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 760px) {
+  .screen-highlights {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .screen-highlights {
+    grid-template-columns: 1fr;
+  }
+}
