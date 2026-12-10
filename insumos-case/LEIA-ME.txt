@@ -1,0 +1,14 @@
+CASE INSUMOS — versão final integrada ao portfólio
+
+Suba/substitua estes arquivos dentro de projetos/insumos/ no seu repositório:
+- index.html
+- project.css
+- assets/ (mantenha as duas imagens)
+
+A URL permanece: https://sarahcnog.github.io/projetos/insumos/
+
+A navbar é branca e minimalista, com "Voltar ao portfólio" à esquerda e PT/EN à direita.
+O cabeçalho do case é amarelo, sem fotografia, com título, descrição e ícone ilustrativo à direita.
+O rodapé é branco e minimalista, com copyright centralizado, seguindo a referência da página principal.
+
+O botão PROTÓTIPO permanece com href="#" até inserir o link público correto.
