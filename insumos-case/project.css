@@ -94,9 +94,8 @@ body {
 .button-samples span:last-child { background: var(--yellow); color: var(--deep); }
 .icon-samples { text-align: center; font-size: 20px !important; }
 .feature-visual, .wide-visual { margin: 30px auto 42px; text-align: center; }
-.feature-visual img { width: min(620px, 100%); }
+.feature-visual img { width: 100%; height: auto; display: block; }
 .wide-visual img { width: 100%; }
-figure img { display: block; height: auto; }
 .features h3 { font-size: 20px; margin: 28px 0 10px; color: var(--deep); }
 .features ul { font-size: clamp(15px, 1.3vw, 18px); padding-left: 30px; margin-top: -12px; color: #59636a; }
 .prototype-wrap { text-align: center; padding: 4px 0 48px; }
