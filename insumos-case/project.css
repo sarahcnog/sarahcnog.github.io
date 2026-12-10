@@ -29,14 +29,17 @@ body {
 }
 .screen-highlights {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px;
-  max-width: 1000px;
+  max-width: 100px;
   margin: 30px auto 45px;
   justify-content: center;
+  justify-items: center;
 }
 
 .highlight-card {
+width: 100%;
+  max-width: 240px;
   min-height: 125px;
   padding: 20px 15px;
   background: #F5F6F7;
