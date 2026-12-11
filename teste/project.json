@@ -2,7 +2,7 @@
   "id": "d4b78f24-76f9-47c2-b9e6-4b3fa8d61a3b",
   "name": "Insumos",
   "status": "draft",
-  "updated": "2026-12-11T20:42:48.062Z",
+  "updated": "2026-12-11T21:07:22.790Z",
   "sections": {
     "identity": {
       "title": {
@@ -270,8 +270,8 @@
             "en": "Input editing: versioning and data control"
           },
           "text": {
-            "pt": "A tela de edição de um insumo foi projetada para oferecer controle total sobre a criação e atualização de versões, garantindo precisão e segurança no gerenciamento de dados técnicos. Ao trabalhar em uma versão em andamento, o usuário pode editar tanto os dados estruturados quanto os documentos de referência, mantendo um fluxo claro entre construção, validação e publicação das informações.\n\nA interface evidencia o estado da versão (em andamento ou publicada) e permite alternar entre diferentes revisões, preservando o histórico e evitando alterações indevidas em versões já finalizadas. Esse modelo assegura integridade dos dados e rastreabilidade ao longo de todo o ciclo de vida do insumo.\n\nA edição é dividida em duas frentes complementares:\n- Cadastro, onde os dados técnicos são inseridos e estruturados conforme o tipo de insumo\n- Anexos, onde documentos obrigatórios e complementares são adicionados e gerenciados\n\nO fluxo de edição também contempla ações claras no rodapé, como salvar alterações, verificar pendências e publicar versão, conduzindo o usuário de forma segura até a finalização.",
-            "en": "The input editing screen was designed to provide full control over creating and updating versions, ensuring accuracy and security when managing technical data. While working on an in-progress version, users can edit both structured data and reference documents, following a clear workflow for building, validating and publishing information.\n\nThe interface highlights the version status (in progress or published) and allows users to switch between revisions, preserving history and preventing unintended changes to finalized versions. This model ensures data integrity and traceability throughout the input lifecycle.\n\nThe editing process is divided into two complementary areas:\n\n- Data entry, where technical information is added and structured according to the input type\n- Attachments, where required and supplementary documents are added and managed\n\nThe editing workflow also includes clear footer actions, such as saving changes, checking pending items and publishing a version, guiding users safely through completion."
+            "pt": "A tela de edição de um insumo foi projetada para oferecer controle total sobre a criação e atualização de versões, garantindo precisão e segurança no gerenciamento de dados técnicos. Ao trabalhar em uma versão em andamento, o usuário pode editar tanto os dados estruturados quanto os documentos de referência, mantendo um fluxo claro entre construção, validação e publicação das informações.\n\nA interface evidencia o estado da versão (em andamento ou publicada) e permite alternar entre diferentes revisões, preservando o histórico e evitando alterações indevidas em versões já finalizadas. Esse modelo assegura integridade dos dados e rastreabilidade ao longo de todo o ciclo de vida do insumo.\n\nA edição é dividida em duas frentes complementares:\n• Cadastro, onde os dados técnicos são inseridos e estruturados conforme o tipo de insumo\n• Anexos, onde documentos obrigatórios e complementares são adicionados e gerenciados\n\nO fluxo de edição também contempla ações claras no rodapé, como salvar alterações, verificar pendências e publicar versão, conduzindo o usuário de forma segura até a finalização.",
+            "en": "The input editing screen was designed to provide full control over creating and updating versions, ensuring accuracy and security when managing technical data. While working on an in-progress version, users can edit both structured data and reference documents, following a clear workflow for building, validating and publishing information.\n\nThe interface highlights the version status (in progress or published) and allows users to switch between revisions, preserving history and preventing unintended changes to finalized versions. This model ensures data integrity and traceability throughout the input lifecycle.\n\nThe editing process is divided into two complementary areas:\n• Data entry, where technical information is added and structured according to the input type\n• Attachments, where required and supplementary documents are added and managed\n\nThe editing workflow also includes clear footer actions, such as saving changes, checking pending items and publishing a version, guiding users safely through completion."
           },
           "image": "assets/image-11.png",
           "icon": "",
@@ -299,7 +299,7 @@
       },
       "text": {
         "pt": "https://www.figma.com/proto/NJnjLBftDv7B8XR4cuwBN4/Portfolio---Sarah-Castro-Nogueira?node-id=908-22243&p=f&viewport=3181%2C1980%2C0.18&t=BX6kTy74sWGeYpNb-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=908%3A22243&page-id=59%3A26829",
-        "en": "https://www.figma.com/"
+        "en": "https://www.figma.com/proto/NJnjLBftDv7B8XR4cuwBN4/Portfolio---Sarah-Castro-Nogueira?node-id=908-22243&p=f&viewport=3181%2C1980%2C0.18&t=BX6kTy74sWGeYpNb-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=908%3A22243&page-id=59%3A26829"
       },
       "image": "",
       "alt": {
