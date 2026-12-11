@@ -1,0 +1,328 @@
+{
+  "id": "d4b78f24-76f9-47c2-b9e6-4b3fa8d61a3b",
+  "name": "Insumos",
+  "status": "draft",
+  "updated": "2026-12-11T20:42:48.062Z",
+  "sections": {
+    "identity": {
+      "title": {
+        "pt": "Insumos",
+        "en": "Insumos"
+      },
+      "text": {
+        "pt": "Centralização e padronização de dados para projetos de Engenharia Submarina.",
+        "en": "Centralizing and standardizing data for Subsea Engineering projects."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [],
+      "category": {
+        "pt": "PROJETO • UX/UI DESIGN",
+        "en": "PROJECT • UX/UI DESIGN"
+      }
+    },
+    "about": {
+      "title": {
+        "pt": "Sobre",
+        "en": "About"
+      },
+      "text": {
+        "pt": "A aplicação é uma solução corporativa desenvolvida no contexto SaaS para a indústria de óleo e gás, atuando como um barramento único de entrada de dados para projetos de Engenharia Submarina. Seu principal objetivo é centralizar e padronizar o envio de informações provenientes de diferentes disciplinas, funcionando como ponto de integração entre essas áreas e os módulos de projeto.",
+        "en": "This corporate SaaS application was developed for the oil and gas industry, serving as a single data-entry gateway for Subsea Engineering projects. Its main goal is to centralize and standardize information submitted by different disciplines, acting as an integration point between these teams and project modules."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "challenge": {
+      "title": {
+        "pt": "Desafio",
+        "en": "Challenge"
+      },
+      "text": {
+        "pt": "O principal desafio no desenvolvimento dessa aplicação foi transformar um fluxo altamente técnico e complexo em uma experiência digital clara, eficiente e intuitiva. A plataforma precisava lidar com uma grande diversidade de dados provenientes de diferentes disciplinas da Engenharia Submarina, cada uma com suas particularidades, formatos e níveis de detalhamento.\n\nUm dos pontos mais críticos foi organizar um alto volume de informações em uma interface com espaço limitado, sem comprometer a legibilidade ou a usabilidade. Era essencial garantir que o usuário conseguisse navegar entre dados estruturados, documentos de referência, versões e templates de forma fluida, mantendo sempre o contexto e a rastreabilidade das informações.\n\nAlém disso, o sistema precisava ser flexível o suficiente para se adaptar a diferentes tipos de insumos e fases de projeto, ao mesmo tempo em que mantinha consistência visual e de interação. Isso exigiu a criação de uma arquitetura de informação robusta e um design modular, capaz de escalar e se integrar com outros módulos do ecossistema SaaS.\n\nOutro desafio importante foi equilibrar regras de negócio complexas — como controle de versões, validações obrigatórias e integrações automáticas — com uma experiência simples para o usuário final, reduzindo a carga cognitiva e evitando erros operacionais em um ambiente crítico de engenharia.",
+        "en": "The main challenge was turning a highly technical and complex workflow into a clear, efficient and intuitive digital experience. The platform had to handle a wide range of data from different Subsea Engineering disciplines, each with its own requirements, formats and levels of detail.\n\nOne of the most critical points was organizing a large volume of information in a limited interface without compromising readability or usability. Users needed to move smoothly between structured data, reference documents, versions and templates while preserving context and traceability.\n\nThe system also needed to adapt to different types of inputs and project phases while maintaining visual and interaction consistency. This required a robust information architecture and a modular design that could scale and integrate with other modules in the SaaS ecosystem.\n\nAnother key challenge was balancing complex business rules — such as version control, mandatory validations and automatic integrations — with a simple user experience, reducing cognitive load and preventing operational errors in a critical engineering environment."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "role": {
+      "title": {
+        "pt": "Meu papel",
+        "en": "My role"
+      },
+      "text": {
+        "pt": "Atuei como UI/UX Designer, sendo responsável por traduzir requisitos técnicos complexos e regras de negócio robustas em uma interface clara, funcional e centrada no usuário.\n\nMeu trabalho envolveu a definição da arquitetura da informação e a organização dos fluxos principais da aplicação, garantindo que tarefas como cadastro, edição, versionamento e consulta de insumos fossem realizadas de forma estruturada e previsível. Para isso, projetei padrões de navegação consistentes e uma hierarquia visual que facilitasse a leitura e o entendimento das informações, mesmo em um contexto de alta complexidade.\n\nTambém fui responsável pelo desenho de componentes e layouts modulares, permitindo que a interface se adaptasse a diferentes tipos de insumos e templates, sem perder consistência entre as telas. Além disso, atuei na construção de uma experiência integrada com os demais módulos do sistema, assegurando continuidade na jornada do usuário dentro do ecossistema.\n\nAo longo do projeto, trabalhei em colaboração com times multidisciplinares, participando ativamente da definição de soluções, validação de fluxos e acompanhamento da implementação, garantindo aderência entre design e desenvolvimento.",
+        "en": "I worked as a UI/UX Designer, translating complex technical requirements and business rules into a clear, functional and user-centered interface.\n\nMy work included defining the information architecture and organizing the application's main flows, ensuring that tasks such as creating, editing, versioning and consulting inputs were structured and predictable. I designed consistent navigation patterns and a visual hierarchy that made information easier to scan and understand, even in a highly complex context.\n\nI also designed modular components and layouts, allowing the interface to adapt to different input types and templates while maintaining consistency across screens. In addition, I helped build an integrated experience with the system's other modules, ensuring continuity throughout the user journey.\n\nThroughout the project, I collaborated with multidisciplinary teams, contributing to solution definition, flow validation and implementation follow-up to ensure alignment between design and development."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "process": {
+      "title": {
+        "pt": "Processo de design",
+        "en": "Design process"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "title": {
+            "pt": "Descoberta",
+            "en": "Discovery"
+          },
+          "text": {
+            "pt": "User Research\nEntrevistas",
+            "en": "User research\nInterviews"
+          },
+          "highlights": [],
+          "icon": "assets/image-1.webp"
+        },
+        {
+          "title": {
+            "pt": "Definição",
+            "en": "Definition"
+          },
+          "text": {
+            "pt": "Declaração do problema\nPrincipais dores",
+            "en": "Problem statement\nMain pain points"
+          },
+          "highlights": [],
+          "icon": "assets/image-2.webp"
+        },
+        {
+          "title": {
+            "pt": "Ideação",
+            "en": "Ideation"
+          },
+          "text": {
+            "pt": "Fluxos de usuário\nArquitetura",
+            "en": "User flows\nInformation architecture"
+          },
+          "highlights": [],
+          "icon": "assets/image-3.webp"
+        },
+        {
+          "title": {
+            "pt": "Design",
+            "en": "Design"
+          },
+          "text": {
+            "pt": "UI Design\nProtótipos",
+            "en": "UI design\nPrototypes"
+          },
+          "highlights": [],
+          "icon": "assets/image-4.webp"
+        },
+        {
+          "title": {
+            "pt": "Testes",
+            "en": "Testing"
+          },
+          "text": {
+            "pt": "Coleta de feedback\nMelhorias",
+            "en": "Feedback collection\nIterations and improvements"
+          },
+          "highlights": [],
+          "icon": "assets/image-5.webp"
+        },
+        {
+          "title": {
+            "pt": "Entrega",
+            "en": "Delivery"
+          },
+          "text": {
+            "pt": "Handoff\nDocumentação",
+            "en": "Handoff\nDocumentation"
+          },
+          "highlights": [],
+          "icon": "assets/image-6.webp"
+        }
+      ]
+    },
+    "disclaimer": {
+      "title": {
+        "pt": "",
+        "en": ""
+      },
+      "text": {
+        "pt": "Projeto desenvolvido durante minha atuação no Laboratório de Computação Científica e Visualização (LCCV). Por questões de segurança de dados, os valores e informações apresentados neste protótipo são fictícios.",
+        "en": "Project developed during my work at the Laboratory of Scientific Computing and Visualization (LCCV). For data security reasons, the values and information shown in this prototype are fictional."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [],
+      "logo": "assets/image-7.png"
+    },
+    "system": {
+      "title": {
+        "pt": "Design System",
+        "en": "Design System"
+      },
+      "text": {
+        "pt": "O design system utilizado neste projeto não foi desenvolvido por mim, porém atuei diretamente no consumo e aplicação dele na criação das telas da aplicação. Durante o processo, identifiquei oportunidades de melhoria e contribui com sugestões para adaptar os componentes às necessidades específicas do contexto de engenharia, garantindo maior clareza, consistência e usabilidade.",
+        "en": "The design system used in this project was not created by me; however, I worked directly with it when designing the application screens. During the process, I identified opportunities for improvement and suggested component adaptations to meet the specific needs of the engineering context, ensuring greater clarity, consistency and usability."
+      },
+      "image": "assets/image-8.png",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "features": {
+      "title": {
+        "pt": "Key Features",
+        "en": "Key Features"
+      },
+      "text": {
+        "pt": "A aplicação foi projetada para viabilizar a entrada, organização e governança de dados técnicos, submetidos por diferentes equipes, ao longo de todo o ciclo de vida dos projetos de Engenharia Submarina. Sua interface suporta a submissão de diferentes tipos de informações — como especificações, documentos e dados estruturados — de forma padronizada, garantindo confiabilidade e alinhamento entre as áreas envolvidas.\n\nIntegrada a um ecossistema maior de soluções, a plataforma permite que os dados inseridos sejam automaticamente distribuídos e reutilizados em diferentes etapas do projeto, promovendo continuidade e reduzindo retrabalho. A estrutura da aplicação foi pensada para acompanhar a evolução dos projetos, oferecendo recursos que apoiam desde as fases iniciais de análise até os níveis mais detalhados de desenvolvimento.\n\nAlém disso, o sistema incorpora mecanismos que asseguram controle e organização das informações ao longo do tempo, possibilitando a gestão de versões, acompanhamento de alterações e adaptação a diferentes contextos de uso por meio de templates específicos.",
+        "en": "The application was designed to support the submission, organization and governance of technical data provided by different teams throughout the lifecycle of Subsea Engineering projects. Its interface supports different types of information — including specifications, documents and structured data — in a standardized way, ensuring reliability and alignment across teams.\n\nAs part of a broader ecosystem of solutions, the platform allows submitted data to be automatically distributed and reused across project stages, improving continuity and reducing rework. Its structure supports project evolution, from early analysis to more detailed development stages.\n\nThe system also includes mechanisms to keep information organized over time, enabling version management, change tracking and adaptation to different usage contexts through specific templates."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "title": {
+            "pt": "Tela inicial e Mural de projetos",
+            "en": "Home screen and Project Board"
+          },
+          "text": {
+            "pt": "A tela inicial da aplicação apresenta o Mural de Projetos, um ponto central para visualização e gerenciamento dos insumos em andamento. A interface foi desenhada para oferecer uma visão consolidada dos projetos, permitindo que o usuário acompanhe rapidamente o status, progresso e últimas atualizações de cada item.\n\nCada projeto é exibido em formato de card expansível, trazendo informações essenciais como identificadores (código IUP e tag), progresso geral e acesso direto aos módulos relacionados. Ao expandir um projeto, o usuário visualiza os insumos organizados por fase — como Seleção de Alternativas, Conceitual e Básico de Rígidos — facilitando o entendimento do contexto e da evolução dos dados dentro do fluxo de engenharia.\n\nA estrutura prioriza escaneabilidade e eficiência, permitindo que usuários identifiquem rapidamente quais insumos possuem versões publicadas, quais ainda estão pendentes e quem foi o responsável pelas últimas atualizações.",
+            "en": "The application's home screen features the Project Board, a central place to view and manage ongoing inputs. The interface provides a consolidated project overview, allowing users to quickly track each item's status, progress and latest updates.\n\nEach project is displayed as an expandable card with key information such as identifiers (IUP code and tag), overall progress and direct access to related modules. Expanding a project reveals inputs organized by phase — such as Alternatives Selection, Conceptual and Rigid Basic — helping users understand the context and evolution of data within the engineering workflow.\n\nThe structure prioritizes scanability and efficiency, helping users quickly identify which inputs have published versions, which are still pending and who was responsible for the latest updates."
+          },
+          "image": "assets/image-9.png",
+          "highlights": [
+            {
+              "pt": "Visão consolidada dos projetos",
+              "en": "Consolidated project overview"
+            },
+            {
+              "pt": "Cards expansíveis por projeto",
+              "en": "Expandable project cards"
+            },
+            {
+              "pt": "Versionamento dos insumos",
+              "en": "Input version control"
+            },
+            {
+              "pt": "Indicador de progresso",
+              "en": "Progress indicator"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Insumo selecionado",
+            "en": "Selected input"
+          },
+          "text": {
+            "pt": "A tela de detalhamento de um insumo foi projetada para oferecer uma experiência completa de consulta e gestão de dados, organizando as informações em duas frentes principais: Cadastro e Anexos. Essa divisão permite separar claramente os dados estruturados dos documentos de apoio, facilitando tanto a leitura quanto a edição das informações.\n\nA navegação por versões é um elemento central da interface, permitindo ao usuário alternar entre diferentes revisões de um mesmo insumo, com indicação clara de status (como versões publicadas) e acesso ao histórico. Isso garante rastreabilidade e segurança na evolução dos dados ao longo do projeto.\n\nNa aba Cadastro, são apresentados os dados estruturados do insumo. É importante destacar que, com exceção da aba de Anexos, o conteúdo da aba de Cadastro é dinâmico e adaptado de acordo com o tipo e as características de cada insumo, garantindo flexibilidade para diferentes contextos e necessidades de projeto.\n\nJá a aba Anexos concentra os documentos de referência associados ao insumo, com informações detalhadas sobre cada arquivo, como tipo, revisão, autoria e data, além de ações rápidas para download ou acesso ao conteúdo.",
+            "en": "The input detail screen was designed to provide a complete data consultation and management experience, organizing information into two main areas: Data Entry and Attachments. This division clearly separates structured data from supporting documents, making information easier to read and edit.\n\nVersion navigation is a central part of the interface, allowing users to switch between different revisions of the same input, with clear status indicators (such as published versions) and access to the history. This ensures traceability and security as data evolves throughout the project.\n\nThe Data Entry tab displays the input's structured data. It is important to note that, except for the Attachments tab, the content in Data Entry is dynamic and adapts to each input's type and characteristics, providing flexibility for different project contexts and needs.\n\nThe Attachments tab brings together reference documents associated with the input, with detailed information about each file, such as type, revision, author and date, as well as quick actions to download or access the content."
+          },
+          "image": "assets/image-10.png",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Separação entre dados e documentos",
+              "en": "Separation of data and documents"
+            },
+            {
+              "pt": "Controle de versões",
+              "en": "Version control"
+            },
+            {
+              "pt": "Conteúdo dinâmico e adaptável ao insumo",
+              "en": "Dynamic content adapted to each input"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Edição de Insumos: versionamento e controle de dados",
+            "en": "Input editing: versioning and data control"
+          },
+          "text": {
+            "pt": "A tela de edição de um insumo foi projetada para oferecer controle total sobre a criação e atualização de versões, garantindo precisão e segurança no gerenciamento de dados técnicos. Ao trabalhar em uma versão em andamento, o usuário pode editar tanto os dados estruturados quanto os documentos de referência, mantendo um fluxo claro entre construção, validação e publicação das informações.\n\nA interface evidencia o estado da versão (em andamento ou publicada) e permite alternar entre diferentes revisões, preservando o histórico e evitando alterações indevidas em versões já finalizadas. Esse modelo assegura integridade dos dados e rastreabilidade ao longo de todo o ciclo de vida do insumo.\n\nA edição é dividida em duas frentes complementares:\n- Cadastro, onde os dados técnicos são inseridos e estruturados conforme o tipo de insumo\n- Anexos, onde documentos obrigatórios e complementares são adicionados e gerenciados\n\nO fluxo de edição também contempla ações claras no rodapé, como salvar alterações, verificar pendências e publicar versão, conduzindo o usuário de forma segura até a finalização.",
+            "en": "The input editing screen was designed to provide full control over creating and updating versions, ensuring accuracy and security when managing technical data. While working on an in-progress version, users can edit both structured data and reference documents, following a clear workflow for building, validating and publishing information.\n\nThe interface highlights the version status (in progress or published) and allows users to switch between revisions, preserving history and preventing unintended changes to finalized versions. This model ensures data integrity and traceability throughout the input lifecycle.\n\nThe editing process is divided into two complementary areas:\n\n- Data entry, where technical information is added and structured according to the input type\n- Attachments, where required and supplementary documents are added and managed\n\nThe editing workflow also includes clear footer actions, such as saving changes, checking pending items and publishing a version, guiding users safely through completion."
+          },
+          "image": "assets/image-11.png",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Histórico de simulações",
+              "en": "Simulation history"
+            },
+            {
+              "pt": "Layout de visualização dividida",
+              "en": "Split-view layout"
+            },
+            {
+              "pt": "Formulário estruturado",
+              "en": "Structured form"
+            }
+          ]
+        }
+      ]
+    },
+    "prototype": {
+      "title": {
+        "pt": "Protótipo",
+        "en": "Prototype"
+      },
+      "text": {
+        "pt": "https://www.figma.com/proto/NJnjLBftDv7B8XR4cuwBN4/Portfolio---Sarah-Castro-Nogueira?node-id=908-22243&p=f&viewport=3181%2C1980%2C0.18&t=BX6kTy74sWGeYpNb-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=908%3A22243&page-id=59%3A26829",
+        "en": "https://www.figma.com/"
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "client": {
+      "title": {
+        "pt": "Cliente",
+        "en": "Client"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "assets/image-12.png",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    }
+  }
+}
