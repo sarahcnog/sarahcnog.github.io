@@ -2,7 +2,7 @@
   "id": "d4b78f24-76f9-47c2-b9e6-4b3fa8d61a3b",
   "name": "Insumos",
   "status": "draft",
-  "updated": "2026-12-11T21:20:56.917Z",
+  "updated": "2026-12-11T21:25:44.841Z",
   "sections": {
     "identity": {
       "title": {
@@ -93,7 +93,7 @@
             "en": "Discovery"
           },
           "text": {
-            "pt": "• User Research\n• Entrevistas",
+            "pt": "User Research\nEntrevistas",
             "en": "• User research\n• Interviews"
           },
           "highlights": [],
@@ -105,7 +105,7 @@
             "en": "Definition"
           },
           "text": {
-            "pt": "• Declaração do problema\n• Principais dores",
+            "pt": "Declaração do problema\nPrincipais dores",
             "en": "• Problem statement\n• Main pain points"
           },
           "highlights": [],
@@ -117,7 +117,7 @@
             "en": "Ideation"
           },
           "text": {
-            "pt": "• Fluxos de usuário\n• Arquitetura",
+            "pt": "Fluxos de usuário\nArquitetura",
             "en": "• User flows\n• Information architecture"
           },
           "highlights": [],
@@ -129,7 +129,7 @@
             "en": "Design"
           },
           "text": {
-            "pt": "• UI Design\n• Protótipos",
+            "pt": "UI Design\nProtótipos",
             "en": "• UI design\n• Prototypes"
           },
           "highlights": [],
@@ -141,7 +141,7 @@
             "en": "Testing"
           },
           "text": {
-            "pt": "• Coleta de feedback\n• Melhorias",
+            "pt": "Coleta de feedback\nMelhorias",
             "en": "• Feedback collection\n• Iterations and improvements"
           },
           "highlights": [],
@@ -153,7 +153,7 @@
             "en": "Delivery"
           },
           "text": {
-            "pt": "• Handoff\n• Documentação",
+            "pt": "Handoff\nDocumentação",
             "en": "• Handoff\n• Documentation"
           },
           "highlights": [],
