@@ -2,7 +2,7 @@
   "id": "effa6652-e662-43fb-b908-5a98c96e4cec",
   "name": "IRP",
   "status": "draft",
-  "updated": "2026-12-12T02:10:57.191Z",
+  "updated": "2026-12-12T02:34:08.305Z",
   "sections": {
     "identity": {
       "title": {
@@ -224,7 +224,7 @@
             "pt": "A tela foi organizada em camadas de leitura, posicionando KPIs executivos no topo para uma visão imediata, gráficos analíticos no corpo da página para aprofundamento e uma navegação técnica estruturada na lateral. \n\nPara reduzir a carga cognitiva, a hierarquia visual foi trabalhada por meio do agrupamento em blocos funcionais, aplicação de uma tipografia clara e consistente, definição de espaçamentos adequados entre módulos e uso estratégico de cores para diferenciar categorias técnicas. Além disso, as visualizações foram desenhadas para responder perguntas reais dos usuários, como a distribuição de plataformas por tipo, quais ativos concentram mais risers, a evolução histórica de instalações e comparativos anuais de linhas instaladas.\n\nA navegação lateral foi pensada para permitir que os usuários especialistas encontrassem rapidamente as informações desejadas, organizadas em módulos, sem comprometer a compreensão geral da aplicação.",
             "en": "The screen was structured into reading layers, positioning executive KPIs at the top for immediate overview, analytical charts in the body for deeper insights, and a structured technical navigation panel on the side.\n\nTo reduce cognitive load, the visual hierarchy was refined through the grouping of functional blocks, the use of clear and consistent typography, well-defined spacing between modules, and the strategic application of color to differentiate technical categories. Additionally, the visualizations were designed to answer real user questions, such as the distribution of platforms by type, which assets concentrate the highest number of risers, the historical evolution of installations, and year-over-year comparisons of installed lines.\n\nThe side navigation was designed to enable expert users to quickly locate the desired information, organized into modules, without compromising the overall understanding of the application.\nPara reduzir a carga cognitiva, a hierarquia visual foi trabalhada por meio do agrupamento em blocos funcionais, aplicação de uma tipografia clara e consistente, definição de espaçamentos adequados entre módulos e uso estratégico de cores para diferenciar categorias técnicas. Além disso, as visualizações foram desenhadas para responder perguntas reais dos usuários, como a distribuição de plataformas por tipo, quais ativos concentram mais risers, a evolução histórica de instalações e comparativos anuais de linhas instaladas.\n\nA navegação lateral foi pensada para permitir que os usuários especialistas encontrassem rapidamente as informações desejadas, organizadas em módulos, sem comprometer a compreensão geral da aplicação."
           },
-          "image": "assets/image-10.webp",
+          "image": "assets/image-10.png",
           "icon": "",
           "highlights": [
             {
