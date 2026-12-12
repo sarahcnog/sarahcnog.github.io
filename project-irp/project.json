@@ -1,0 +1,451 @@
+{
+  "id": "effa6652-e662-43fb-b908-5a98c96e4cec",
+  "name": "IRP",
+  "status": "draft",
+  "updated": "2026-12-12T02:10:57.191Z",
+  "sections": {
+    "identity": {
+      "title": {
+        "pt": "IRP",
+        "en": "IRP"
+      },
+      "text": {
+        "pt": "Aplicação corporativa para centralização de dados técnicos offshore",
+        "en": "Corporate application centralizing offshore technical data"
+      },
+      "image": "assets/image-1.webp",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [],
+      "category": {
+        "pt": "PROJETO • UX/UI DESIGN",
+        "en": "PROJECT • UX/UI DESIGN"
+      }
+    },
+    "about": {
+      "title": {
+        "pt": "Sobre",
+        "en": "About"
+      },
+      "text": {
+        "pt": "A Interface-Riser Plataforma (IRP) é uma aplicação corporativa desenvolvida para centralizar e organizar dados técnicos essenciais relacionados a plataformas offshore e suas interligações. A solução substitui a consulta a arquivos dispersos por uma base única, integrada e confiável, permitindo que equipes técnicas acessem rapidamente informações críticas para planejamento, estudos e tomada de decisão.",
+        "en": "The Interface-Riser Platform (IRP) is a corporate application developed to centralize and organize essential technical data related to offshore platforms and their interconnections. The solution replaces the need to consult scattered files with a single, integrated, and reliable database, enabling technical teams to quickly access critical information for planning, studies, and decision-making."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "challenge": {
+      "title": {
+        "pt": "Desafio",
+        "en": "Challenge"
+      },
+      "text": {
+        "pt": "O desenvolvimento envolveu lidar com a complexidade de um ambiente altamente técnico e orientado a dados, no qual os usuários dependem de precisão, rastreabilidade e agilidade na consulta de informações.\n\nEntre os principais desafios estavam: transformar grandes volumes de dados técnicos em uma interface compreensível e navegável; estruturar fluxos claros para diferentes perfis de usuário (visualização vs. administração); garantir confiabilidade e validação dos dados, evidenciando claramente status e responsáveis; permitir manipulação eficiente de dados (importação, exportação e edição) sem comprometer a integridade das informações; e organizar múltiplos módulos técnicos (offset, ancoragem, RAO, pull-in, balcão de risers) em uma arquitetura de informação intuitiva.\n\nOutro ponto crítico foi equilibrar densidade de informação com usabilidade, garantindo que especialistas conseguissem executar tarefas complexas com eficiência, sem aumentar a carga cognitiva.",
+        "en": "The development involved dealing with the complexity of a highly technical and data-driven environment, where users rely on accuracy, traceability, and speed when accessing information.\n\nThe main challenges included transforming large volumes of technical data into a clear and navigable interface; structuring intuitive flows for different user profiles (viewing vs. administration); ensuring data reliability and validation, with clearly visible status and ownership; enabling efficient data handling (import, export, and editing) without compromising data integrity; and organizing multiple technical modules (offset, anchoring, RAO, pull-in, riser desk) within an intuitive information architecture.\n\nAnother critical aspect was balancing information density with usability, ensuring that specialists could perform complex tasks efficiently without increasing cognitive load."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "role": {
+      "title": {
+        "pt": "Meu papel",
+        "en": "My role"
+      },
+      "text": {
+        "pt": "Atuei como UX/UI Designer responsável por estruturar a experiência do produto de ponta a ponta, traduzindo um sistema altamente técnico em uma solução clara, funcional e orientada ao usuário. \n\nA partir de uma imersão no contexto com especialistas e stakeholders, transformei requisitos complexos em fluxos e estruturas compreensíveis, definindo a arquitetura da informação e organizando a navegação entre diferentes módulos e perfis de uso. Trabalhei na simplificação de tarefas críticas, reduzindo a carga cognitiva em interfaces densas em dados, e criei layouts consistentes e escaláveis, com foco em legibilidade e eficiência operacional. \n\nAo longo do processo, colaborei de forma próxima com o time de desenvolvimento e especialistas técnicos, iterando continuamente com base em feedbacks para garantir uma experiência intuitiva, confiável e alinhada às necessidades reais do negócio.",
+        "en": "I worked as a UX/UI Designer responsible for structuring the end-to-end product experience, translating a highly technical system into a clear, functional, and user-centered solution.\n\nThrough deep immersion in the context alongside specialists and stakeholders, I transformed complex requirements into understandable flows and structures, defining the information architecture and organizing navigation across different modules and user roles. I focused on simplifying critical tasks, reducing cognitive load in data-dense interfaces, and creating consistent, scalable layouts with an emphasis on readability and operational efficiency.\n\nThroughout the process, I collaborated closely with the development team and technical experts, continuously iterating based on feedback to ensure an intuitive, reliable experience aligned with real business needs."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "process": {
+      "title": {
+        "pt": "Processo de design",
+        "en": "Design process"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "title": {
+            "pt": "Descoberta",
+            "en": "Discover"
+          },
+          "text": {
+            "pt": "User Research\nEntrevistas",
+            "en": "User Research\nStakeholder interviews"
+          },
+          "image": "",
+          "icon": "assets/image-2.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Definição",
+            "en": "Define"
+          },
+          "text": {
+            "pt": "Declaração do problema\nPrincipais dores",
+            "en": "Problem statement\nPain points"
+          },
+          "image": "",
+          "icon": "assets/image-3.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Ideação",
+            "en": "Ideate"
+          },
+          "text": {
+            "pt": "Fluxos de usuário\nArquitetura\nExploração de conceitos",
+            "en": "User flows\nArchitecture\nConcept exploration"
+          },
+          "image": "",
+          "icon": "assets/image-4.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Design",
+            "en": "Design"
+          },
+          "text": {
+            "pt": "UI Design\nProtótipos",
+            "en": "Wireframes\nUI Design\nPrototypes"
+          },
+          "image": "",
+          "icon": "assets/image-5.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Testes",
+            "en": "Test"
+          },
+          "text": {
+            "pt": "Coleta de feedback\nIterações e melhorias",
+            "en": "Feedback collection\nIterations and improvements"
+          },
+          "image": "",
+          "icon": "assets/image-6.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Entrega",
+            "en": "Deliver"
+          },
+          "text": {
+            "pt": "Handoff\nDocumentação\nManual do usuário",
+            "en": "Handoff\nDocumentation\nUser Manual"
+          },
+          "image": "",
+          "icon": "assets/image-7.webp",
+          "highlights": []
+        }
+      ]
+    },
+    "disclaimer": {
+      "title": {
+        "pt": "",
+        "en": ""
+      },
+      "text": {
+        "pt": "Projeto desenvolvido durante minha atuação no Laboratório de Computação Científica e Visualização (LCCV). Por questões de segurança de dados, os valores e informações apresentados neste protótipo são fictícios.",
+        "en": "This project was developed during my time at the Laboratory of Scientific Computing and Visualization (LCCV). For data security reasons, the values and information shown in this prototype are fictional."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [],
+      "logo": "assets/image-8.webp"
+    },
+    "system": {
+      "title": {
+        "pt": "Design System",
+        "en": "Design System"
+      },
+      "text": {
+        "pt": "O design system utilizado neste projeto não foi desenvolvido por mim, porém atuei diretamente no consumo e aplicação dele na criação das telas da aplicação. Durante o processo, identifiquei oportunidades de melhoria e contribui com sugestões para adaptar os componentes às necessidades específicas do contexto de engenharia, garantindo maior clareza, consistência e usabilidade.",
+        "en": "The design system used in this project was not developed by me; however, I was directly involved in consuming and applying it to create the application’s screens. Throughout the process, I identified opportunities for improvement and contributed suggestions to adapt the components to the specific needs of the engineering context, ensuring greater clarity, consistency, and usability."
+      },
+      "image": "assets/image-9.webp",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "features": {
+      "title": {
+        "pt": "Key Features",
+        "en": "Key Features"
+      },
+      "text": {
+        "pt": "Os usuários precisavam ter uma visão rápida do estado operacional dos ativos, navegar entre diferentes módulos técnicos sem se perder, identificar padrões e tendências históricas com facilidade e reduzir o tempo de interpretação de dados críticos. No cenário inicial, a alta densidade informacional e a pouca hierarquia visual dificultavam análises rápidas e impactavam a tomada de decisão.",
+        "en": "Users needed to have a quick overview of the operational status of assets, navigate across different technical modules without getting lost, easily identify patterns and historical trends, and reduce the time required to interpret critical data. In the initial scenario, the high information density and limited visual hierarchy made quick analysis difficult and negatively impacted decision-making."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "title": {
+            "pt": "Dashboard",
+            "en": "Dashboard"
+          },
+          "text": {
+            "pt": "A tela foi organizada em camadas de leitura, posicionando KPIs executivos no topo para uma visão imediata, gráficos analíticos no corpo da página para aprofundamento e uma navegação técnica estruturada na lateral. \n\nPara reduzir a carga cognitiva, a hierarquia visual foi trabalhada por meio do agrupamento em blocos funcionais, aplicação de uma tipografia clara e consistente, definição de espaçamentos adequados entre módulos e uso estratégico de cores para diferenciar categorias técnicas. Além disso, as visualizações foram desenhadas para responder perguntas reais dos usuários, como a distribuição de plataformas por tipo, quais ativos concentram mais risers, a evolução histórica de instalações e comparativos anuais de linhas instaladas.\n\nA navegação lateral foi pensada para permitir que os usuários especialistas encontrassem rapidamente as informações desejadas, organizadas em módulos, sem comprometer a compreensão geral da aplicação.",
+            "en": "The screen was structured into reading layers, positioning executive KPIs at the top for immediate overview, analytical charts in the body for deeper insights, and a structured technical navigation panel on the side.\n\nTo reduce cognitive load, the visual hierarchy was refined through the grouping of functional blocks, the use of clear and consistent typography, well-defined spacing between modules, and the strategic application of color to differentiate technical categories. Additionally, the visualizations were designed to answer real user questions, such as the distribution of platforms by type, which assets concentrate the highest number of risers, the historical evolution of installations, and year-over-year comparisons of installed lines.\n\nThe side navigation was designed to enable expert users to quickly locate the desired information, organized into modules, without compromising the overall understanding of the application.\nPara reduzir a carga cognitiva, a hierarquia visual foi trabalhada por meio do agrupamento em blocos funcionais, aplicação de uma tipografia clara e consistente, definição de espaçamentos adequados entre módulos e uso estratégico de cores para diferenciar categorias técnicas. Além disso, as visualizações foram desenhadas para responder perguntas reais dos usuários, como a distribuição de plataformas por tipo, quais ativos concentram mais risers, a evolução histórica de instalações e comparativos anuais de linhas instaladas.\n\nA navegação lateral foi pensada para permitir que os usuários especialistas encontrassem rapidamente as informações desejadas, organizadas em módulos, sem comprometer a compreensão geral da aplicação."
+          },
+          "image": "assets/image-10.webp",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Dashboard interativo",
+              "en": "Interactive dashboard"
+            },
+            {
+              "pt": "Sidebar lateral colapsável com a arquitetura técnica",
+              "en": "Collapsible sidebar with technical architecture"
+            },
+            {
+              "pt": "Mapa geográfico com a localização das plataformas",
+              "en": "Geographic map displaying platform locations"
+            },
+            {
+              "pt": "Gráficos comparativos e de série temporal",
+              "en": "Comparative and time-series charts"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Dados da Plataforma",
+            "en": "Platform Data"
+          },
+          "text": {
+            "pt": "Esta tela apresenta a visão completa de uma plataforma específica dentro do IRP, reunindo dados operacionais, estruturais e geográficos em um único ambiente. O objetivo foi organizar informações técnicas de alta complexidade de forma clara, segmentada e fácil de consultar, garantindo eficiência tanto para análise quanto para atualização de dados.",
+            "en": "This screen presents the complete view of a specific platform within the IRP, consolidating operational, structural, and geographic data into a single environment. The objective was to organize highly complex technical information in a clear, structured, and easy-to-consult manner, ensuring efficiency for both analysis and data updates."
+          },
+          "image": "assets/image-11.webp",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Dados gerais estruturados",
+              "en": "Structured general data"
+            },
+            {
+              "pt": "Multi visão das coordenadas",
+              "en": "Multi-view coordinate display"
+            },
+            {
+              "pt": "Tooltips explicativos",
+              "en": "Explanatory tooltips"
+            },
+            {
+              "pt": "Imagem da plataforma",
+              "en": "Platform image"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Dados de Offset",
+            "en": "Offset Data"
+          },
+          "text": {
+            "pt": "A interface foi projetada para priorizar a visualização e comparação de dados. O ponto focal é um gráfico de radar dinâmico que traduz coordenadas complexas em uma forma geométrica intuitiva, permitindo a identificação imediata de desvios de segurança. A inclusão de indicadores de status e validação foi pensada para garantir que o operador tome decisões baseadas em informações íntegras e atualizadas.",
+            "en": "The interface was designed to prioritize data visualization and comparison. The focal point is a dynamic radar chart that translates complex coordinates into an intuitive geometric shape, enabling the immediate identification of safety deviations. The inclusion of status and validation indicators was intended to ensure that operators make decisions based on accurate and up-to-date information."
+          },
+          "image": "assets/image-12.webp",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Validação dos dados",
+              "en": "Data validation"
+            },
+            {
+              "pt": "Comparação de dados projetados e executados",
+              "en": "Comparison between planned and executed data"
+            },
+            {
+              "pt": "Visualização gráfica",
+              "en": "Graphical visualization"
+            },
+            {
+              "pt": "Arquivos de referências",
+              "en": "Reference files"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Dados de Ancoragem e Dados de Metocean",
+            "en": "Mooring Data and Metocean Data"
+          },
+          "text": {
+            "pt": "Design de Data Grid focado em escaneabilidade, com preferência do usuário por tabelas. Para estes módulos, que disponibiliza os dados através de integrações com outras aplicações, foi priorizada uma hierarquia visual limpa com suporte a ordenação por colunas e busca global, permitindo que o usuário localize ativos específicos em uma base de dados de escala industrial com esforço cognitivo mínimo.\"",
+            "en": "Data Grid design focused on scannability, aligned with the user preference for tabular views. For these modules, which provide data through integrations with other applications, a clean visual hierarchy was prioritized, with support for column sorting and global search. This approach enables users to locate specific assets within an industrial-scale database with minimal cognitive effort."
+          },
+          "image": "assets/image-13.webp",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Banco de dados",
+              "en": "Database"
+            },
+            {
+              "pt": "Exportação de arquivos",
+              "en": "File export"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Dados de RAO",
+            "en": "RAO Data"
+          },
+          "text": {
+            "pt": "Nesta seção do projeto, além do banco de dados do módulo, o desafio era permitir que o engenheiro realizasse o upload e a gestão de modelos de análise sem sair da visão geral do projeto. Assim, foi implementado um sistema de modais com navegação interna, eliminando a necessidade de navegação entre múltiplas páginas para completar um único fluxo de upload.",
+            "en": "In this section of the project, in addition to the module’s database, the challenge was to allow engineers to upload and manage analysis models without leaving the project overview. To address this, a modal system with internal navigation was implemented, eliminating the need to navigate across multiple pages to complete a single upload workflow."
+          },
+          "image": "assets/image-14.webp",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Banco de dados",
+              "en": "Database"
+            },
+            {
+              "pt": "Modelos de análise",
+              "en": "Analysis models"
+            },
+            {
+              "pt": "Exportação de arquivos",
+              "en": "File export"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Dados de Pull-In",
+            "en": "Pull-In Data"
+          },
+          "text": {
+            "pt": "Para esse módulo, o foco principal foi otimizar a eficiência na inserção de dados técnicos, mantendo clareza. A interface foi estruturada em tabelas categorizadas e organizadas por lógica funcional, permitindo que o usuário configure guinchos com precisão e total compreensão dos parâmetros envolvidos. Além disso, também foi incorporado um sistema de status de validação dos dados, oferecendo feedback imediato e reforçando a segurança, consistência e confiabilidade das informações registradas.",
+            "en": "For this module, the primary focus was to optimize efficiency in entering technical data while maintaining clarity. The interface was structured using categorized tables organized by functional logic, allowing users to configure winches with precision and a full understanding of the parameters involved. Additionally, a data validation status system was incorporated, providing immediate feedback and reinforcing the safety, consistency, and reliability of the recorded information."
+          },
+          "image": "assets/image-15.webp",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Validação dos dados",
+              "en": "Data validation"
+            },
+            {
+              "pt": "Banco de dados",
+              "en": "Database"
+            },
+            {
+              "pt": "Edição dos dados",
+              "en": "Data editing"
+            },
+            {
+              "pt": "Exportação de dados",
+              "en": "File export"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Balcão de Riser",
+            "en": "Riser Balcony"
+          },
+          "text": {
+            "pt": "Neste projeto, o módulo central é o Balcão de Riser, utilizado por engenheiros de petróleo e operadores para monitorar e configurar dezenas de conexões simultaneamente. Antes da solução, essas informações estavam distribuídas em planilhas isoladas e desenhos técnicos estáticos, o que tornava a identificação de conflitos espaciais e a gestão de slots um processo lento, fragmentado e suscetível a erros humanos.\n\nA proposta foi transformar essa complexidade em clareza operacional. Na visão em tabela, o usuário pode escolher a “lente” de visualização, adaptando os dados ao seu objetivo de análise sem comprometer a organização da interface. Essa flexibilidade mantém o ambiente limpo, enquanto sustenta fluxos de trabalho altamente técnicos.\n\nAlém disso, foi desenvolvido um mapa esquemático interativo da plataforma, no qual cada riser é codificado por cores conforme sua função. Essa abordagem visual reduz drasticamente o tempo de identificação de componentes e permite uma leitura espacial imediata, tornando evidentes possíveis sobreposições ou conflitos físicos.\n\nO módulo também incorpora indicadores de validade dos dados e uma funcionalidade de reporte de inconsistências, reforçando a confiabilidade das informações e promovendo maior segurança nas decisões.\n\nO resultado foi a transformação de uma tarefa essencialmente analítica em uma experiência visual orientada à prevenção de erros — uma ferramenta que vai além do armazenamento de dados, atuando como suporte ativo ao planejamento técnico e à gestão eficiente das plataformas.",
+            "en": "In this project, the central module is the Riser Balcony, used by petroleum engineers and operators to monitor and configure dozens of connections simultaneously. Before this solution, this information was scattered across isolated spreadsheets and static technical drawings, making the identification of spatial conflicts and slot management a slow, fragmented process prone to human error.\n\nThe goal was to transform this complexity into operational clarity. In the table view, users can select their preferred “lens” for visualization, adapting the data to their analytical objective without compromising the interface organization. This flexibility maintains a clean environment while supporting highly technical workflows.\n\nAdditionally, an interactive schematic map of the platform was developed, with each riser color-coded according to its function. This visual approach drastically reduces the time required to identify components and allows immediate spatial comprehension, making potential overlaps or physical conflicts clearly visible.\n\nThe module also incorporates data validity indicators and a functionality for reporting inconsistencies, reinforcing information reliability and promoting safer decision-making.\n\nThe result was the transformation of an essentially analytical task into a visual experience focused on error prevention — a tool that goes beyond data storage, actively supporting technical planning and efficient platform management."
+          },
+          "image": "assets/image-16.webp",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Banco de dados",
+              "en": "Database"
+            },
+            {
+              "pt": "Visualização gráfica",
+              "en": "Graphical visualization"
+            },
+            {
+              "pt": "Validação de dados",
+              "en": "Data validation"
+            },
+            {
+              "pt": "Edição de dados",
+              "en": "Data editing"
+            }
+          ]
+        }
+      ]
+    },
+    "prototype": {
+      "title": {
+        "pt": "Protótipo",
+        "en": "Prototype"
+      },
+      "text": {
+        "pt": "https://www.figma.com/proto/NJnjLBftDv7B8XR4cuwBN4/Portfolio---Sarah-Castro-Nogueira?page-id=55%3A22857&node-id=573-34782&viewport=216%2C1261%2C0.64&t=Kxl9nK8b7JJn5828-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=573%3A34782&show-proto-sidebar=1",
+        "en": "https://www.figma.com/proto/NJnjLBftDv7B8XR4cuwBN4/Portfolio---Sarah-Castro-Nogueira?page-id=55%3A22857&node-id=573-34782&viewport=216%2C1261%2C0.64&t=Kxl9nK8b7JJn5828-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=573%3A34782&show-proto-sidebar=1"
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "client": {
+      "title": {
+        "pt": "Cliente",
+        "en": "Client"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "assets/image-17.webp",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    }
+  }
+}

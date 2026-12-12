@@ -1,0 +1,9 @@
+CASE: IRP
+
+Arquivos exportados no formato do template do portfólio:
+- index.html: página do case.
+- project.css: estilos originais do template.
+- assets/: imagens enviadas no editor.
+- project.json: cópia dos dados e traduções.
+
+Publique os arquivos index.html e project.css e a pasta assets juntos na pasta do projeto no GitHub Pages. A página possui alternância PT/EN.
