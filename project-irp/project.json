@@ -2,7 +2,7 @@
   "id": "effa6652-e662-43fb-b908-5a98c96e4cec",
   "name": "IRP",
   "status": "draft",
-  "updated": "2026-12-12T02:34:08.305Z",
+  "updated": "2026-12-12T02:43:39.576Z",
   "sections": {
     "identity": {
       "title": {
@@ -254,7 +254,7 @@
             "pt": "Esta tela apresenta a visão completa de uma plataforma específica dentro do IRP, reunindo dados operacionais, estruturais e geográficos em um único ambiente. O objetivo foi organizar informações técnicas de alta complexidade de forma clara, segmentada e fácil de consultar, garantindo eficiência tanto para análise quanto para atualização de dados.",
             "en": "This screen presents the complete view of a specific platform within the IRP, consolidating operational, structural, and geographic data into a single environment. The objective was to organize highly complex technical information in a clear, structured, and easy-to-consult manner, ensuring efficiency for both analysis and data updates."
           },
-          "image": "assets/image-11.webp",
+          "image": "assets/image-11.png",
           "icon": "",
           "highlights": [
             {
@@ -284,7 +284,7 @@
             "pt": "A interface foi projetada para priorizar a visualização e comparação de dados. O ponto focal é um gráfico de radar dinâmico que traduz coordenadas complexas em uma forma geométrica intuitiva, permitindo a identificação imediata de desvios de segurança. A inclusão de indicadores de status e validação foi pensada para garantir que o operador tome decisões baseadas em informações íntegras e atualizadas.",
             "en": "The interface was designed to prioritize data visualization and comparison. The focal point is a dynamic radar chart that translates complex coordinates into an intuitive geometric shape, enabling the immediate identification of safety deviations. The inclusion of status and validation indicators was intended to ensure that operators make decisions based on accurate and up-to-date information."
           },
-          "image": "assets/image-12.webp",
+          "image": "assets/image-12.png",
           "icon": "",
           "highlights": [
             {
@@ -314,7 +314,7 @@
             "pt": "Design de Data Grid focado em escaneabilidade, com preferência do usuário por tabelas. Para estes módulos, que disponibiliza os dados através de integrações com outras aplicações, foi priorizada uma hierarquia visual limpa com suporte a ordenação por colunas e busca global, permitindo que o usuário localize ativos específicos em uma base de dados de escala industrial com esforço cognitivo mínimo.\"",
             "en": "Data Grid design focused on scannability, aligned with the user preference for tabular views. For these modules, which provide data through integrations with other applications, a clean visual hierarchy was prioritized, with support for column sorting and global search. This approach enables users to locate specific assets within an industrial-scale database with minimal cognitive effort."
           },
-          "image": "assets/image-13.webp",
+          "image": "assets/image-13.png",
           "icon": "",
           "highlights": [
             {
@@ -336,7 +336,7 @@
             "pt": "Nesta seção do projeto, além do banco de dados do módulo, o desafio era permitir que o engenheiro realizasse o upload e a gestão de modelos de análise sem sair da visão geral do projeto. Assim, foi implementado um sistema de modais com navegação interna, eliminando a necessidade de navegação entre múltiplas páginas para completar um único fluxo de upload.",
             "en": "In this section of the project, in addition to the module’s database, the challenge was to allow engineers to upload and manage analysis models without leaving the project overview. To address this, a modal system with internal navigation was implemented, eliminating the need to navigate across multiple pages to complete a single upload workflow."
           },
-          "image": "assets/image-14.webp",
+          "image": "assets/image-14.png",
           "icon": "",
           "highlights": [
             {
@@ -362,7 +362,7 @@
             "pt": "Para esse módulo, o foco principal foi otimizar a eficiência na inserção de dados técnicos, mantendo clareza. A interface foi estruturada em tabelas categorizadas e organizadas por lógica funcional, permitindo que o usuário configure guinchos com precisão e total compreensão dos parâmetros envolvidos. Além disso, também foi incorporado um sistema de status de validação dos dados, oferecendo feedback imediato e reforçando a segurança, consistência e confiabilidade das informações registradas.",
             "en": "For this module, the primary focus was to optimize efficiency in entering technical data while maintaining clarity. The interface was structured using categorized tables organized by functional logic, allowing users to configure winches with precision and a full understanding of the parameters involved. Additionally, a data validation status system was incorporated, providing immediate feedback and reinforcing the safety, consistency, and reliability of the recorded information."
           },
-          "image": "assets/image-15.webp",
+          "image": "assets/image-15.png",
           "icon": "",
           "highlights": [
             {
@@ -392,7 +392,7 @@
             "pt": "Neste projeto, o módulo central é o Balcão de Riser, utilizado por engenheiros de petróleo e operadores para monitorar e configurar dezenas de conexões simultaneamente. Antes da solução, essas informações estavam distribuídas em planilhas isoladas e desenhos técnicos estáticos, o que tornava a identificação de conflitos espaciais e a gestão de slots um processo lento, fragmentado e suscetível a erros humanos.\n\nA proposta foi transformar essa complexidade em clareza operacional. Na visão em tabela, o usuário pode escolher a “lente” de visualização, adaptando os dados ao seu objetivo de análise sem comprometer a organização da interface. Essa flexibilidade mantém o ambiente limpo, enquanto sustenta fluxos de trabalho altamente técnicos.\n\nAlém disso, foi desenvolvido um mapa esquemático interativo da plataforma, no qual cada riser é codificado por cores conforme sua função. Essa abordagem visual reduz drasticamente o tempo de identificação de componentes e permite uma leitura espacial imediata, tornando evidentes possíveis sobreposições ou conflitos físicos.\n\nO módulo também incorpora indicadores de validade dos dados e uma funcionalidade de reporte de inconsistências, reforçando a confiabilidade das informações e promovendo maior segurança nas decisões.\n\nO resultado foi a transformação de uma tarefa essencialmente analítica em uma experiência visual orientada à prevenção de erros — uma ferramenta que vai além do armazenamento de dados, atuando como suporte ativo ao planejamento técnico e à gestão eficiente das plataformas.",
             "en": "In this project, the central module is the Riser Balcony, used by petroleum engineers and operators to monitor and configure dozens of connections simultaneously. Before this solution, this information was scattered across isolated spreadsheets and static technical drawings, making the identification of spatial conflicts and slot management a slow, fragmented process prone to human error.\n\nThe goal was to transform this complexity into operational clarity. In the table view, users can select their preferred “lens” for visualization, adapting the data to their analytical objective without compromising the interface organization. This flexibility maintains a clean environment while supporting highly technical workflows.\n\nAdditionally, an interactive schematic map of the platform was developed, with each riser color-coded according to its function. This visual approach drastically reduces the time required to identify components and allows immediate spatial comprehension, making potential overlaps or physical conflicts clearly visible.\n\nThe module also incorporates data validity indicators and a functionality for reporting inconsistencies, reinforcing information reliability and promoting safer decision-making.\n\nThe result was the transformation of an essentially analytical task into a visual experience focused on error prevention — a tool that goes beyond data storage, actively supporting technical planning and efficient platform management."
           },
-          "image": "assets/image-16.webp",
+          "image": "assets/image-16.png",
           "icon": "",
           "highlights": [
             {
