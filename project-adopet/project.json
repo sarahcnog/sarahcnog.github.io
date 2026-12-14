@@ -1,0 +1,519 @@
+{
+  "id": "6b25e53f-f03f-4693-81ac-0d46bc40a605",
+  "name": "AdoPET",
+  "status": "draft",
+  "updated": "2026-12-14T21:22:45.716Z",
+  "sections": {
+    "identity": {
+      "enabled": true,
+      "title": {
+        "pt": "AdoPET",
+        "en": "AdoPET"
+      },
+      "text": {
+        "pt": "Aplicativo mobile com foco em adoção de animais",
+        "en": "Mobile application focused on animal adoption"
+      },
+      "image": "assets/image-1.webp",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [],
+      "category": {
+        "pt": "PROJETO • UX/UI DESIGN",
+        "en": "PROJECT • UX/UI DESIGN"
+      }
+    },
+    "about": {
+      "enabled": true,
+      "title": {
+        "pt": "Sobre",
+        "en": "About"
+      },
+      "text": {
+        "pt": "O aplicativo foi idealizado para facilitar e humanizar o processo de adoção de animais de rua resgatados por abrigos. A proposta central do design é conectar, de forma simples e acessível, pessoas interessadas em adotar com organizações que atuam no resgate.",
+        "en": "The app was designed to facilitate and humanize the adoption process of stray animals rescued by shelters. The core idea of the design is to connect, in a simple and accessible way, people interested in adopting with organizations that carry out rescue efforts."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "client": {
+      "enabled": true,
+      "title": {
+        "pt": "Cliente",
+        "en": "Client"
+      },
+      "text": {
+        "pt": "Projeto pessoal",
+        "en": "Personal project"
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "challenge": {
+      "enabled": true,
+      "title": {
+        "pt": "Desafio",
+        "en": "Challenge"
+      },
+      "text": {
+        "pt": "Um dos principais desafios dessa criação foi equilibrar funcionalidade e sensibilidade emocional. Diferentemente de aplicativos tradicionais, este projeto exige uma abordagem centrada na empatia, pois envolve histórias reais de abandono e recuperação. Foi necessário desenvolver um design que transmitisse confiança e credibilidade, ao mesmo tempo em que despertasse conexão afetiva entre usuários e animais. Além disso, houve o desafio de atender às necessidades de diferentes públicos — abrigos, voluntários e adotantes — garantindo acessibilidade, clareza nas informações e uma experiência fluida em todas as etapas do processo de adoção.",
+        "en": "One of the main challenges in creating this project was balancing functionality with emotional sensitivity. Unlike traditional apps, this project requires an empathy-centered approach, as it involves real stories of abandonment and recovery. It was necessary to develop a design that conveyed trust and credibility while also fostering an emotional connection between users and animals. In addition, there was the challenge of meeting the needs of different audiences — shelters, volunteers, and adopters — ensuring accessibility, clarity of information, and a smooth experience throughout every stage of the adoption process."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "role": {
+      "enabled": true,
+      "title": {
+        "pt": "Meu papel",
+        "en": "My role"
+      },
+      "text": {
+        "pt": "Como UX/UI Designer, conduzi o desenvolvimento completo de um aplicativo pensado para tornar a adoção de animais mais humana, acessível e empática. O objetivo não era apenas simplificar um processo, mas criar pontes emocionais entre animais resgatados e pessoas dispostas a oferecer um novo lar.\n\nEste projeto representa o que acredito que o design pode fazer de melhor: não apenas resolver problemas, mas gerar conexão e impacto. Ao unir design centrado no usuário com um propósito social forte, a solução final contribui para dar visibilidade a animais resgatados e incentivar jornadas de adoção mais conscientes e afetivas.",
+        "en": "As a UX/UI Designer, I led the end-to-end development of a mobile application designed to make animal adoption more human, accessible, and empathetic. The goal was not only to simplify a process, but to build emotional bridges between rescued animals and people willing to offer them a new home.\n\nThis project represents what I believe design can do at its best: not only solve problems, but create connection and impact. By combining user-centered design with a strong social purpose, the final solution helps give visibility to rescued animals and encourages more conscious and compassionate adoption journeys."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "process": {
+      "enabled": true,
+      "title": {
+        "pt": "Processo de design",
+        "en": "Design process"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "title": {
+            "pt": "Descoberta",
+            "en": "Discover"
+          },
+          "text": {
+            "pt": "User Research\nAnálise de mercado",
+            "en": "User Research\nMarket analysis"
+          },
+          "image": "",
+          "icon": "assets/image-2.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Definição",
+            "en": "Define"
+          },
+          "text": {
+            "pt": "Declaração do problema\nPersonas\nPrincipais dores",
+            "en": "Problem statement\nPersonas\nPain points"
+          },
+          "image": "",
+          "icon": "assets/image-3.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Ideação",
+            "en": "Ideate"
+          },
+          "text": {
+            "pt": "Brainstorming\nFluxos do usuário\nArquitetura\nExploração de conceitos",
+            "en": "Brainstorming\nUser flows\nArchitecture\nConcept exploration"
+          },
+          "image": "",
+          "icon": "assets/image-4.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Design",
+            "en": "Design"
+          },
+          "text": {
+            "pt": "Wireframes\nUI Design\nGuia de estilos\nProtótipos",
+            "en": "Wireframes\nUI Design\nStyle Guide\nPrototypes"
+          },
+          "image": "",
+          "icon": "assets/image-5.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Testes",
+            "en": "Test"
+          },
+          "text": {
+            "pt": "Coleta de feedback\nIterações e melhorias",
+            "en": "Feedback collection\nIterations and improvements"
+          },
+          "image": "",
+          "icon": "assets/image-6.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Entrega",
+            "en": "Deliver"
+          },
+          "text": {
+            "pt": "Handoff\nDocumentação",
+            "en": "Handoff\nDocumentation"
+          },
+          "image": "",
+          "icon": "assets/image-7.webp",
+          "highlights": []
+        }
+      ]
+    },
+    "disclaimer": {
+      "enabled": false,
+      "title": {
+        "pt": "",
+        "en": ""
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "system": {
+      "enabled": true,
+      "title": {
+        "pt": "Elementos de interface",
+        "en": "UI elements"
+      },
+      "text": {
+        "pt": "Esta seção apresenta os elementos visuais e interativos que compõem a interface, como ícones, botões, formas e padrões gráficos. Cada elemento foi definido para manter a consistência visual, facilitar a interação e proporcionar uma experiência intuitiva e harmoniosa ao usuário.",
+        "en": "This section showcases the visual and interactive elements that make up the interface, such as icons, buttons, shapes, and graphic patterns. Each element was carefully defined to maintain visual consistency, facilitate interaction, and provide users with an intuitive and cohesive experience."
+      },
+      "image": "assets/image-8.webp",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "features": {
+      "enabled": false,
+      "title": {
+        "pt": "Key Features",
+        "en": "Key Features"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "prototype": {
+      "enabled": true,
+      "title": {
+        "pt": "Protótipo",
+        "en": "Prototype"
+      },
+      "text": {
+        "pt": "https://www.figma.com/proto/NJnjLBftDv7B8XR4cuwBN4/Portfolio---Sarah-Castro-Nogueira?page-id=70%3A24372&type=design&node-id=70-26082&viewport=139%2C162%2C0.07&t=nfvAIUjQLXpgMMaI-1&scaling=min-zoom&starting-point-node-id=70%3A26082&mode=design",
+        "en": "https://www.figma.com/proto/NJnjLBftDv7B8XR4cuwBN4/Portfolio---Sarah-Castro-Nogueira?page-id=70%3A24372&type=design&node-id=70-26082&viewport=139%2C162%2C0.07&t=nfvAIUjQLXpgMMaI-1&scaling=min-zoom&starting-point-node-id=70%3A26082&mode=design"
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "persona": {
+      "title": {
+        "pt": "",
+        "en": ""
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "items": [],
+      "enabled": false,
+      "name": {
+        "pt": "",
+        "en": ""
+      },
+      "quote": {
+        "pt": "",
+        "en": ""
+      },
+      "about": {
+        "pt": "",
+        "en": ""
+      },
+      "demographics": {
+        "pt": "",
+        "en": ""
+      },
+      "needs": {
+        "pt": "",
+        "en": ""
+      },
+      "frustrations": {
+        "pt": "",
+        "en": ""
+      },
+      "demographicFields": {
+        "age": {
+          "pt": "",
+          "en": ""
+        },
+        "profession": {
+          "pt": "",
+          "en": ""
+        },
+        "location": {
+          "pt": "",
+          "en": ""
+        },
+        "income": {
+          "pt": "",
+          "en": ""
+        },
+        "nationality": {
+          "pt": "",
+          "en": ""
+        },
+        "lifestyle": {
+          "pt": "",
+          "en": ""
+        }
+      }
+    },
+    "logo": {
+      "title": {
+        "pt": "Logo",
+        "en": "Logo"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "assets/image-9.webp",
+      "items": [
+        {
+          "title": {
+            "pt": "Cores",
+            "en": "Colors"
+          },
+          "text": {
+            "pt": "A combinação de azul e laranja cria um equilíbrio harmonioso, simbolizando a ligação harmoniosa entre humanos e animais facilitada pela nossa plataforma. Também garante visibilidade e memorabilidade, fazendo com que nosso logotipo se destaque entre os demais.",
+            "en": "The combination of blue and orange creates a harmonious balance,  signifying the harmonious bond between humans and animals facilitated  through our platform. It also ensures visibility and memorability,  making our logo stand out amidst the crowd."
+          },
+          "image": "",
+          "icon": "",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Ilustração",
+            "en": "Illustration"
+          },
+          "text": {
+            "pt": "O logotipo do nosso aplicativo de adoção foi cuidadosamente elaborado para representar a essência da compaixão, esperança e conectividade no universo da adoção de animais. A ilustração de uma pegada serve como um símbolo universalmente reconhecido de animais, especialmente associado a calor, cuidado e companheirismo.",
+            "en": "Our adoption app logo is carefully crafted to embody the essence of compassion, hope, and connectivity within the realm of animal adoption. The illustration of a paw print serves as a universally recognized symbol of animals, particularly associated with warmth, care, and companionship."
+          },
+          "image": "",
+          "icon": "",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Fontes",
+            "en": "Fonts"
+          },
+          "text": {
+            "pt": "As formas distintas das letras da Showcard Gothic ajudam a criar um logotipo memorável e único, que se destaca na mente dos usuários. Ela adiciona um toque de diversão e leveza ao logotipo, refletindo a alegria e felicidade associadas a receber um novo amigo peludo na vida.",
+            "en": "The distinctive letterforms of Showcard Gothic help to create a memorable and distinctive logo that stands out in users' minds. It adds a touch of fun and lightheartedness to the logo, reflecting the joy and happiness associated with welcoming a new furry friend into one's life."
+          },
+          "image": "",
+          "icon": "",
+          "highlights": []
+        }
+      ],
+      "enabled": true
+    },
+    "palette": {
+      "title": {
+        "pt": "Paleta de cores",
+        "en": "Color palette"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "assets/image-10.webp",
+      "items": [
+        {
+          "title": {
+            "pt": "Cor primária: Laranja",
+            "en": "Primary color: Orange"
+          },
+          "text": {
+            "pt": "O laranja é frequentemente associado a calor, energia e simpatia. No contexto de um aplicativo de adoção de animais, essa cor pode evocar sentimentos de felicidade e entusiasmo, incentivando os usuários a interagir com o aplicativo e explorar os animais disponíveis.",
+            "en": "Orange is often associated with warmth, energy, and friendliness. In the context of an animal adoption app, this color can evoke feelings of happiness and enthusiasm, encouraging users to engage with the app and explore available animals."
+          },
+          "image": "",
+          "icon": "",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Cor secundária: Azul",
+            "en": "Secondary color: Blue"
+          },
+          "text": {
+            "pt": "O azul é comumente associado à confiança, tranquilidade e confiabilidade. No contexto de um aplicativo de adoção de animais, o azul pode transmitir uma sensação de profissionalismo e credibilidade, tranquilizando os usuários quanto à legitimidade e qualidade do processo de adoção.",
+            "en": "Blue is commonly associated with trust, tranquility, and reliability. In the context of an animal adoption app, blue can convey a sense of professionalism and credibility, reassuring users about the legitimacy and quality of the adoption process."
+          },
+          "image": "",
+          "icon": "",
+          "highlights": []
+        }
+      ],
+      "enabled": true
+    },
+    "typography": {
+      "title": {
+        "pt": "Tipografia",
+        "en": "Typography"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "assets/image-11.webp",
+      "items": [
+        {
+          "title": {
+            "pt": "",
+            "en": ""
+          },
+          "text": {
+            "pt": "A fonte Quicksand, com sua aparência moderna e amigável, contribui para criar uma experiência de usuário acolhedora e intuitiva no aplicativo de adoção de animais, melhorando a legibilidade e o engajamento dos usuários que buscam encontrar seu companheiro peludo ideal.\n\nO peso médio da fonte pode ser utilizado para o corpo do texto, oferecendo uma interface limpa e de fácil leitura para usuários que navegam por diversos perfis de animais, descrições e critérios de adoção. Já o peso em negrito pode ser usado em headings, títulos e botões importantes de chamada para ação dentro do app. Essa variação de peso adiciona hierarquia e interesse visual, direcionando a atenção para elementos-chave como animais em destaque, eventos de adoção ou alertas urgentes.",
+            "en": "The Quicksand font, with its modern and friendly appearance, contributes  to creating a welcoming and intuitive user experience in the animal  adoption application, enhancing readability and engagement for users  seeking to find their perfect furry companion.\n\nThe medium weight of the font can be utilized for body text, providing a clean and easily readable interface for users browsing through various animal profiles, descriptions, and adoption criteria. On the other hand, the bold weight can be employed for headings, titles, and important call-to-action buttons within the app. This weight variation adds hierarchy and visual interest, drawing attention to key elements such as featured animals, adoption events, or urgent alerts."
+          },
+          "image": "",
+          "icon": "",
+          "highlights": []
+        }
+      ],
+      "enabled": true
+    },
+    "flow": {
+      "title": {
+        "pt": "Fluxo",
+        "en": "Flow"
+      },
+      "text": {
+        "pt": "Esta seção apresenta os principais fluxos de navegação e interação do projeto, demonstrando como as telas se conectam e como o usuário percorre as diferentes etapas da experiência. O objetivo é evidenciar a organização das jornadas, a lógica de navegação e a relação entre as funcionalidades, proporcionando uma visão clara e estruturada da experiência proposta.",
+        "en": "This section presents the main navigation and interaction flows of the project, illustrating how screens connect and how users navigate through different stages of the experience. The goal is to highlight the organization of user journeys, navigation logic, and the relationships between features, providing a clear and structured overview of the proposed experience."
+      },
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "items": [],
+      "enabled": true,
+      "images": {
+        "pt": "assets/image-12.webp",
+        "en": "assets/image-13.webp"
+      }
+    },
+    "videos": {
+      "title": {
+        "pt": "Vídeos",
+        "en": "Videos"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "items": [
+        {
+          "title": {
+            "pt": "Apresentação do projeto",
+            "en": "Project presentation"
+          },
+          "image": "assets/image-14.webp",
+          "url": "https://www.youtube.com/watch?v=vf29UOyA9VU",
+          "audio": {
+            "pt": "Português",
+            "en": "Portuguese"
+          },
+          "subtitles": {
+            "pt": "Inglês",
+            "en": "English"
+          }
+        }
+      ],
+      "enabled": true,
+      "webImage": "",
+      "webUrl": "",
+      "mobileImage": "",
+      "mobileUrl": ""
+    }
+  }
+}
