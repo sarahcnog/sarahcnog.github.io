@@ -1,0 +1,451 @@
+{
+  "id": "d902d3f7-4bb5-425f-87c9-07b84e192fec",
+  "name": "Banco de equipamentos",
+  "status": "published",
+  "updated": "2026-12-14T01:33:14.258Z",
+  "sections": {
+    "identity": {
+      "enabled": true,
+      "title": {
+        "pt": "Banco de equipamentos",
+        "en": "Banco de equipamentos"
+      },
+      "text": {
+        "pt": "Gestão centralizada do acervo de equipamentos submarinos",
+        "en": "Centralized management of the subsea equipment inventory"
+      },
+      "image": "assets/image-1.webp",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [],
+      "category": {
+        "pt": "PROJETO • UX/UI DESIGN",
+        "en": "PROJECT • UX/UI DESIGN"
+      }
+    },
+    "about": {
+      "enabled": true,
+      "title": {
+        "pt": "Sobre",
+        "en": "About"
+      },
+      "text": {
+        "pt": "Esta aplicação foi desenvolvida para centralizar e gerenciar o acervo de equipamentos utilizados no contexto da engenharia submarina. O sistema funciona como um banco de dados interno, permitindo o registro, organização e consulta de informações técnicas sobre diferentes equipamentos utilizados em projetos e operações.",
+        "en": "This application was developed to centralize and manage the equipment repository used in the context of submarine engineering. The system functions as an internal database, enabling the registration, organization, and consultation of technical information about different types of equipment used in projects and operations."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "client": {
+      "enabled": true,
+      "title": {
+        "pt": "Cliente",
+        "en": "Client"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "assets/image-2.webp",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "challenge": {
+      "enabled": true,
+      "title": {
+        "pt": "Desafio",
+        "en": "Challenge"
+      },
+      "text": {
+        "pt": "Antes do desenvolvimento da aplicação, as informações sobre equipamentos estavam dispersas ou organizadas de forma pouco padronizada, dificultando a busca, atualização e gerenciamento dos dados. Esse cenário impactava a eficiência dos processos internos e aumentava o tempo necessário para localizar informações relevantes.\n\nO desafio do projeto foi estruturar uma solução que permitisse organizar esse acervo técnico de forma clara, confiável e acessível para diferentes usuários dentro da empresa. A interface precisava facilitar a navegação, a inserção de novos registros e a consulta de dados, garantindo ao mesmo tempo consistência das informações e escalabilidade do sistema para acompanhar o crescimento da base de equipamentos.",
+        "en": "I worked as a UX/UI Designer in the development of the application, responsible for structuring the user experience and the system interface. My work involved understanding the needs within the submarine engineering context and translating technical requirements into a clear, organized, and efficient digital solution.\n\nMy main responsibilities included defining the information architecture, creating navigation flows, and designing the application interfaces. I also contributed to organizing the content and data structure, ensuring that users could register, locate, and manage equipment in an intuitive way.\n\nAdditionally, I collaborated with the technical team during the development process to ensure that design decisions were implemented consistently with the project goals and user needs."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "role": {
+      "enabled": true,
+      "title": {
+        "pt": "Meu papel",
+        "en": "My role"
+      },
+      "text": {
+        "pt": "Atuei como UX/UI Designer no desenvolvimento da aplicação, sendo responsável por estruturar a experiência do usuário e a interface do sistema. Meu trabalho envolveu compreender as necessidades do contexto da engenharia submarina e traduzir requisitos técnicos em uma solução digital clara, organizada e eficiente.\n\nEntre minhas principais responsabilidades estavam a definição da arquitetura da informação, a criação de fluxos de navegação e o design das interfaces da aplicação. Também participei da organização dos conteúdos e da estrutura dos dados, garantindo que os usuários pudessem registrar, localizar e gerenciar equipamentos de forma intuitiva.\n\nAlém disso, colaborei com a equipe técnica durante o processo de desenvolvimento para assegurar que as decisões de design fossem implementadas de maneira consistente com os objetivos do projeto e as necessidades dos usuários.",
+        "en": "I worked as a UX/UI Designer responsible for structuring the end-to-end product experience, translating a highly technical system into a clear, functional, and user-centered solution.\n\nThrough deep immersion in the context alongside specialists and stakeholders, I transformed complex requirements into understandable flows and structures, defining the information architecture. I focused on simplifying critical tasks, reducing cognitive load in data-dense interfaces, and creating consistent, scalable layouts with an emphasis on readability and operational efficiency.\n\nThroughout the process, I collaborated closely with the development team and technical experts, continuously iterating based on feedback to ensure an intuitive, reliable experience aligned with real business needs."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "process": {
+      "enabled": true,
+      "title": {
+        "pt": "Processo de design",
+        "en": "Design process"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "title": {
+            "pt": "Descoberta",
+            "en": "Discover"
+          },
+          "text": {
+            "pt": "User Research\nEntrevistas",
+            "en": "User Research\nStakeholder interviews"
+          },
+          "image": "",
+          "icon": "assets/image-3.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Definição",
+            "en": "Define"
+          },
+          "text": {
+            "pt": "Declaração do problema\nPrincipais dores",
+            "en": "Problem statement\nPain points"
+          },
+          "image": "",
+          "icon": "assets/image-4.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Ideação",
+            "en": "Ideate"
+          },
+          "text": {
+            "pt": "Fluxos de usuário\nArquitetura\nExploração de conceitos",
+            "en": "User flows\nArchitecture\nConcept exploration"
+          },
+          "image": "",
+          "icon": "assets/image-5.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Design",
+            "en": "Design"
+          },
+          "text": {
+            "pt": "UI Design\nProtótipos",
+            "en": "Wireframes\nUI Design\nPrototypes"
+          },
+          "image": "",
+          "icon": "assets/image-6.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Testes",
+            "en": "Test"
+          },
+          "text": {
+            "pt": "Coleta de feedback\nIterações e melhorias",
+            "en": "Feedback collection\nIterations and improvements"
+          },
+          "image": "",
+          "icon": "assets/image-7.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Entrega",
+            "en": "Deliver"
+          },
+          "text": {
+            "pt": "Handoff\nDocumentação",
+            "en": "Handoff\nDocumentation"
+          },
+          "image": "",
+          "icon": "assets/image-8.webp",
+          "highlights": []
+        }
+      ]
+    },
+    "disclaimer": {
+      "enabled": true,
+      "title": {
+        "pt": "",
+        "en": ""
+      },
+      "text": {
+        "pt": "Projeto desenvolvido durante minha atuação no Laboratório de Computação Científica e Visualização (LCCV). Por questões de segurança de dados, os valores e informações apresentados neste protótipo são fictícios.",
+        "en": "This project was developed during my time at the Laboratory of Scientific Computing and Visualization (LCCV). For data security reasons, the values and information shown in this prototype are fictional."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [],
+      "logo": "assets/image-9.webp"
+    },
+    "system": {
+      "enabled": true,
+      "title": {
+        "pt": "Design System",
+        "en": "Design System"
+      },
+      "text": {
+        "pt": "O design system utilizado neste projeto não foi desenvolvido por mim, porém atuei diretamente no consumo e aplicação dele na criação das telas da aplicação. Durante o processo, identifiquei oportunidades de melhoria e contribui com sugestões para adaptar os componentes às necessidades específicas do contexto de engenharia, garantindo maior clareza, consistência e usabilidade.",
+        "en": "The design system used in this project was not developed by me; however, I was directly involved in consuming and applying it to create the application’s screens. Throughout the process, I identified opportunities for improvement and contributed suggestions to adapt the components to the specific needs of the engineering context, ensuring greater clarity, consistency, and usability."
+      },
+      "image": "assets/image-10.webp",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "features": {
+      "enabled": true,
+      "title": {
+        "pt": "Key Features",
+        "en": "Key Features"
+      },
+      "text": {
+        "pt": "À medida que o número de registros de equipamentos continua a crescer, gerenciar as informações técnicas sobre equipamentos de engenharia submarina torna-se cada vez mais ineficiente. Os usuários precisam de uma solução centralizada e estruturada que lhes permita pesquisar, acessar e manter facilmente as especificações técnicas.\n\nPara lidar com esses desafios, a arquitetura da informação foi projetada para organizar o banco de dados de equipamentos em uma estrutura clara e escalável.\n\nA hierarquia do sistema começa com categorias de equipamentos, permitindo que os usuários naveguem pelo banco de dados por meio de agrupamentos lógicos comumente utilizados na engenharia submarina. A partir daí, os usuários podem acessar uma visualização em lista estruturada que exibe os registros de equipamentos dentro de cada categoria.\n\nCada registro leva a um painel detalhado de informações, onde as especificações técnicas são apresentadas em seções organizadas e campos de formulário. Essa estrutura permite que os usuários escaneiem rapidamente as informações, editem registros ou anexem documentação adicional.",
+        "en": "As the number of equipment records continued to grow, managing , technical information about submarine engineering equipment became increasingly inefficient. Users needed a centralized and structured solution that would allow them to easily search, access, and maintain technical specifications.\n\nTo address these challenges, the information architecture was designed to organize the equipment database in a clear and scalable structure.\n\nThe system hierarchy starts with equipment categories, allowing users to navigate the database through logical groupings commonly used in submarine engineering. From there, users can access a structured list view displaying equipment records within each category.\n\nEach record leads to a detailed information panel, where technical specifications are presented in organized sections and form fields. This structure allows users to quickly scan information, edit records, or attach additional documentation."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "title": {
+            "pt": "Tela inicial",
+            "en": "Home"
+          },
+          "text": {
+            "pt": "A tela inicial fornece uma visão geral do banco de dados de equipamentos, permitindo que os usuários acessem rapidamente diferentes categorias de equipamentos utilizadas na engenharia submarina.\n\nA interface foi projetada utilizando um layout baseado em cards, no qual cada card representa uma categoria específica de equipamento, como Árvores de Natal, Bombas, Cabos, Compressores e Conectores Elétricos. Essa estrutura visual ajuda os usuários a identificar facilmente e navegar até a categoria desejada, sem a necessidade de procurar em menus complexos.\n\nÍcones foram incorporados para criar reconhecimento visual e permitir uma varredura mais rápida das informações, o que é especialmente útil para usuários que acessam o sistema com frequência. O layout em grade também melhora a legibilidade e mantém uma interface limpa e organizada.",
+            "en": "The home screen provides an overview of the equipment database, allowing users to quickly access different equipment categories used in submarine engineering.\n\nThe interface was designed using a card-based layout, where each card represents a specific equipment category such as Christmas Trees, Pumps, Cables, Compressors, and Electrical Connectors. This visual structure helps users easily identify and navigate to the desired category without needing to search through complex menus.\n\nIcons were incorporated to create visual recognition and faster scanning, which is particularly useful for users who frequently access the system. The grid layout also improves readability and maintains a clean, organized interface."
+          },
+          "image": "assets/image-11.png",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Navegação baseada em cards",
+              "en": "Card-based navigation"
+            },
+            {
+              "pt": "Hierarquia visual com suporte de ícones",
+              "en": "Icon-supported visual hierarchy"
+            },
+            {
+              "pt": "Ponto de acesso rápido",
+              "en": "Fast entry point"
+            },
+            {
+              "pt": "Layout limpo e minimalista",
+              "en": "Clean and minimal layout"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Lista de equipamentos e exploração de dados",
+            "en": "Equipment list and data exploration"
+          },
+          "text": {
+            "pt": "Após selecionar uma categoria, os usuários acessam uma tabela de dados estruturada que exibe todos os equipamentos registrados dentro daquela categoria. Essa tela foi projetada para apoiar a exploração e o gerenciamento eficiente dos dados.\n\nA tabela permite que os usuários visualizem rapidamente diversos atributos, como códigos de equipamentos, modelos, fornecedores, tipos de serviço e configurações. A organização das colunas garante que as informações mais relevantes apareçam primeiro, ajudando os usuários a identificar os equipamentos com mais rapidez.\n\nPara melhorar a usabilidade ao lidar com grandes volumes de dados, a interface inclui ferramentas para pesquisa, exportação de dados e cadastro de novos equipamentos, acessíveis diretamente na área de cabeçalho da tabela. Esse posicionamento mantém as ações mais comuns facilmente acessíveis sem sobrecarregar a interface.\n\nUma barra lateral de navegação persistente permite que os usuários alternem rapidamente entre as categorias de equipamentos sem precisar retornar à página inicial, o que melhora a eficiência do fluxo de trabalho.",
+            "en": "After selecting a category, users access a structured data table displaying all registered equipment within that category. This screen was designed to support efficient data exploration and management.\n\nThe table allows users to quickly scan multiple attributes such as equipment codes, models, suppliers, service types, and configurations. Column organization ensures that the most relevant information appears first, helping users identify equipment quickly.\n\nTo improve usability when dealing with large datasets, the interface includes tools for searching, exporting data, and creating new records directly from the header area. This placement keeps the most common actions easily accessible without overwhelming the interface.\n\nA persistent sidebar navigation allows users to quickly switch between equipment categories without returning to the homepage, improving workflow efficiency."
+          },
+          "image": "assets/image-12.png",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Navegação lateral persistente",
+              "en": "Persistent side navigation"
+            },
+            {
+              "pt": "Tabela de dados estruturada",
+              "en": "Structured data table"
+            },
+            {
+              "pt": "Recurso de exportação de dados",
+              "en": "Export data feature"
+            },
+            {
+              "pt": "Adicionar novo registro de equipamento",
+              "en": "Add new equipment record"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Detalhes do equipamento",
+            "en": "Equipment details"
+          },
+          "text": {
+            "pt": "A tela de detalhes do equipamento permite que os usuários visualizem, editem e gerenciem informações técnicas detalhadas de cada item de equipamento.\n\nPara dar suporte aos fluxos de trabalho de engenharia, a interface utiliza um layout dividido. À esquerda, os usuários podem navegar e selecionar os equipamentos a partir de uma lista, enquanto o painel à direita exibe o conjunto completo de atributos técnicos associados ao item selecionado.\n\nAs informações são organizadas em campos de formulário estruturados, agrupados em seções lógicas. Essa abordagem melhora a legibilidade e reduz a complexidade ao trabalhar com grandes volumes de dados.\n\nO sistema de abas também permite a inclusão de anexos e documentação adicional, garantindo que todas as informações técnicas relevantes possam ser armazenadas dentro da mesma interface.",
+            "en": "The equipment details screen allows users to view, edit, and manage detailed technical information for each equipment item.\n\nTo support engineering workflows, the interface uses a split layout. On the left, users can browse and select equipment records from the list, while the right panel displays the complete set of technical attributes associated with the selected item.\n\nInformation is organized into structured form fields, grouped into logical sections such as general data, operational parameters, installation details, and configuration. This approach improves readability and reduces the complexity of working with large datasets.\n\nThe tab system also allows the inclusion of attachments and additional documentation, ensuring that all relevant technical information can be stored within the same interface."
+          },
+          "image": "assets/image-13.png",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Layout de visualização dividida",
+              "en": "Split-view layout"
+            },
+            {
+              "pt": "Formulário estruturado",
+              "en": "Structured form field"
+            },
+            {
+              "pt": "Seção de anexos",
+              "en": "Attachment section"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Interfaces de edição e cadastro",
+            "en": "Editing and registration interfaces"
+          },
+          "text": {
+            "pt": "As telas de edição e cadastro seguem o mesmo layout estrutural da visualização de detalhes do equipamento, garantindo consistência na interface e reduzindo a curva de aprendizado dos usuários. Ao manter a mesma estrutura visual e de informação, os usuários podem transitar facilmente entre visualizar dados, editar ou criar novos equipamentos sem precisar reaprender a interface.\n\nAo entrar no modo de edição ou cadastro, os campos que antes estavam bloqueados tornam-se campos de formulário interativos, permitindo que os usuários atualizem informações existentes ou adicionem novos dados de equipamentos. Essa abordagem preserva o layout familiar enquanto possibilita uma entrada de dados eficiente.",
+            "en": "The editing and registration screens follow the same structural layout as the equipment details view, ensuring interface consistency and reducing the learning curve for users. By maintaining the same visual and information structure, users can easily transition from viewing data to editing or creating new records without needing to relearn the interface.\n\nWhen entering edit or creation mode, the previously locked fields become interactive form inputs, allowing users to update existing information or add new equipment data. This approach preserves the familiar layout while enabling efficient data entry."
+          },
+          "image": "assets/image-14.png",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Layout consistente",
+              "en": "Consistent layout"
+            },
+            {
+              "pt": "Campos de formulário editáveis",
+              "en": "Editable form fields"
+            },
+            {
+              "pt": "Estrutura de formulário escalável",
+              "en": "Scalable form structure"
+            }
+          ]
+        }
+      ]
+    },
+    "prototype": {
+      "enabled": true,
+      "title": {
+        "pt": "Protótipo",
+        "en": "Prototype"
+      },
+      "text": {
+        "pt": "https://www.figma.com/proto/NJnjLBftDv7B8XR4cuwBN4/Portfolio---Sarah-Castro-Nogueira?page-id=59%3A26828&node-id=794-111460&viewport=2172%2C4866%2C0.56&t=kW4NEYC1IwW0KfHO-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=794%3A111460",
+        "en": "https://www.figma.com/proto/NJnjLBftDv7B8XR4cuwBN4/Portfolio---Sarah-Castro-Nogueira?page-id=59%3A26828&node-id=794-111460&viewport=2172%2C4866%2C0.56&t=kW4NEYC1IwW0KfHO-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=794%3A111460"
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "persona": {
+      "title": {
+        "pt": "",
+        "en": ""
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "items": [],
+      "enabled": false,
+      "name": {
+        "pt": "",
+        "en": ""
+      },
+      "quote": {
+        "pt": "",
+        "en": ""
+      },
+      "about": {
+        "pt": "",
+        "en": ""
+      },
+      "demographics": {
+        "pt": "",
+        "en": ""
+      },
+      "needs": {
+        "pt": "",
+        "en": ""
+      },
+      "frustrations": {
+        "pt": "",
+        "en": ""
+      },
+      "demographicFields": {
+        "age": {
+          "pt": "",
+          "en": ""
+        },
+        "profession": {
+          "pt": "",
+          "en": ""
+        },
+        "location": {
+          "pt": "",
+          "en": ""
+        },
+        "income": {
+          "pt": "",
+          "en": ""
+        }
+      }
+    },
+    "logo": {
+      "title": {
+        "pt": "",
+        "en": ""
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "items": [],
+      "enabled": false
+    }
+  }
+}
