@@ -1,0 +1,399 @@
+{
+  "id": "b05afc6e-db74-4139-b9cf-ded963c1ec83",
+  "name": "Subsea Power",
+  "status": "draft",
+  "updated": "2026-12-14T00:48:36.052Z",
+  "sections": {
+    "identity": {
+      "enabled": true,
+      "title": {
+        "pt": "Subsea Power",
+        "en": "Subsea Power"
+      },
+      "text": {
+        "pt": "Aplicação para simulação de cargas consumidoras submarinas e seus custos associados",
+        "en": "Application for simulating subsea consumer loads and associated costs"
+      },
+      "image": "assets/image-1.webp",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [],
+      "category": {
+        "pt": "PROJETO • UX/UI DESIGN",
+        "en": "PROJECT • UX/UI DESIGN"
+      }
+    },
+    "about": {
+      "enabled": true,
+      "title": {
+        "pt": "Sobre",
+        "en": "About"
+      },
+      "text": {
+        "pt": "A ferramenta permite que usuários modelem diferentes cenários de cargas consumidoras e analisem os custos envolvidos em determinadas topologias de operação, apoiando análises técnicas e tomadas de decisão em projetos de engenharia submarina.",
+        "en": "The tool allows users to model different consumer load scenarios and analyze the costs involved in specific operational topologies, supporting technical analysis and decision-making in subsea engineering projects."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "client": {
+      "enabled": true,
+      "title": {
+        "pt": "Cliente",
+        "en": "Client"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "assets/image-2.webp",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "challenge": {
+      "enabled": true,
+      "title": {
+        "pt": "Desafio",
+        "en": "Challenge"
+      },
+      "text": {
+        "pt": "O principal desafio do projeto foi transformar requisitos técnicos complexos — próprios do contexto de engenharia submarina — em uma interface clara, objetiva e intuitiva para os usuários.\n\nOutro fator relevante foi a necessidade de projetar telas navegáveis que comportassem grande volume de dados e informações técnicas em resoluções de tela reduzidas, garantindo que os usuários pudessem visualizar cenários, simular operações e avaliar custos de forma eficiente dentro do ambiente da aplicação.",
+        "en": "The main challenge of the project was to translate complex technical requirements — typical of the subsea engineering context — into a clear, objective, and intuitive interface for users.\n\nAnother relevant factor was the need to design navigable screens capable of handling a large volume of data and technical information within reduced screen resolutions, ensuring that users could visualize scenarios, simulate operations, and evaluate costs efficiently within the application environment."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "role": {
+      "enabled": true,
+      "title": {
+        "pt": "Meu papel",
+        "en": "My role"
+      },
+      "text": {
+        "pt": "Atuei como UX/UI Designer no desenvolvimento da aplicação Subsea Power, colaborando na transformação de requisitos técnicos da engenharia submarina em uma experiência digital clara, funcional e eficiente para os usuários.\n\nMinhas responsabilidades envolveram a estruturação da arquitetura da informação, a definição dos fluxos de navegação e o design das interfaces, garantindo que os usuários pudessem modelar cenários, visualizar dados e simular operações de forma intuitiva. Também trabalhei na organização e hierarquização de informações complexas, considerando a necessidade de apresentar grande volume de dados técnicos em telas de baixa resolução.\n\nO foco do meu trabalho foi equilibrar clareza visual, usabilidade e eficiência, permitindo que os usuários analisassem cenários e avaliassem custos de maneira mais ágil dentro do contexto da engenharia subsea.",
+        "en": "I worked as a UX/UI Designer on the development of the Subsea Power application, collaborating in the transformation of subsea engineering technical requirements into a clear, functional, and efficient digital experience for users.\n\nMy responsibilities included structuring the information architecture, defining navigation flows, and designing the interfaces, ensuring that users could model scenarios, visualize data, and simulate operations intuitively. I also worked on organizing and prioritizing complex information, considering the need to present large volumes of technical data on low-resolution screens.\n\nThe focus of my work was to balance visual clarity, usability, and efficiency, enabling users to analyze scenarios and evaluate costs more quickly within the context of subsea engineering."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "process": {
+      "enabled": true,
+      "title": {
+        "pt": "Processo de design",
+        "en": "Design process"
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "title": {
+            "pt": "Descoberta",
+            "en": "Discover"
+          },
+          "text": {
+            "pt": "User Research\nEntrevistas",
+            "en": "User Research\nStakeholder interviews"
+          },
+          "image": "",
+          "icon": "assets/image-3.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Definição",
+            "en": "Define"
+          },
+          "text": {
+            "pt": "Declaração do problema\nPrincipais dores",
+            "en": "Problem statement\nPain points"
+          },
+          "image": "",
+          "icon": "assets/image-4.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Ideação",
+            "en": "Ideate"
+          },
+          "text": {
+            "pt": "Fluxos de usuário\nArquitetura\nExploração de conceitos",
+            "en": "User flows\nArchitecture\nConcept exploration"
+          },
+          "image": "",
+          "icon": "assets/image-5.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Design",
+            "en": "Design"
+          },
+          "text": {
+            "pt": "UI Design\nProtótipos",
+            "en": "Wireframes\nUI Design\nPrototypes"
+          },
+          "image": "",
+          "icon": "assets/image-6.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Testes",
+            "en": "Test"
+          },
+          "text": {
+            "pt": "Coleta de feedback\nIterações e melhorias",
+            "en": "Feedback collection\nIterations and improvements"
+          },
+          "image": "",
+          "icon": "assets/image-7.webp",
+          "highlights": []
+        },
+        {
+          "title": {
+            "pt": "Entrega",
+            "en": "Deliver"
+          },
+          "text": {
+            "pt": "Handoff\nDocumentação",
+            "en": "Handoff\nDocumentation"
+          },
+          "image": "",
+          "icon": "assets/image-8.webp",
+          "highlights": []
+        }
+      ]
+    },
+    "disclaimer": {
+      "enabled": true,
+      "title": {
+        "pt": "",
+        "en": ""
+      },
+      "text": {
+        "pt": "Projeto desenvolvido durante minha atuação no Laboratório de Computação Científica e Visualização (LCCV). Por questões de segurança de dados, os valores e informações apresentados neste protótipo são fictícios.",
+        "en": "This project was developed during my time at the Laboratory of Scientific Computing and Visualization (LCCV). For data security reasons, the values and information shown in this prototype are fictional."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [],
+      "logo": "assets/image-9.webp"
+    },
+    "system": {
+      "enabled": true,
+      "title": {
+        "pt": "Design System",
+        "en": "Design System"
+      },
+      "text": {
+        "pt": "O design system utilizado neste projeto não foi desenvolvido por mim, porém atuei diretamente no consumo e aplicação dele na criação das telas da aplicação. Durante o processo, identifiquei oportunidades de melhoria e contribui com sugestões para adaptar os componentes às necessidades específicas do contexto de engenharia, garantindo maior clareza, consistência e usabilidade.",
+        "en": "The design system used in this project was not developed by me; however, I was directly involved in consuming and applying it to create the application’s screens. Throughout the process, I identified opportunities for improvement and contributed suggestions to adapt the components to the specific needs of the engineering context, ensuring greater clarity, consistency, and usability."
+      },
+      "image": "assets/image-10.webp",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "features": {
+      "enabled": true,
+      "title": {
+        "pt": "Key Features",
+        "en": "Key Features"
+      },
+      "text": {
+        "pt": "A interface da aplicação Subsea Power foi projetada para permitir que engenheiros e usuários técnicos construam cenários de simulação de forma estruturada e progressiva.\n\nFuncionando como um sistema de suporte à decisão (DSS) para engenharia submarina, focando no trade-off entre diferentes arquiteturas elétricas, a aplicação permite comparar o modelo Convencional (transmissão direta ou topside) contra soluções de Transformadores Submarinos (elevação/redução de tensão no leito) e VFDs Submarinos (controle de velocidade de motores em profundidade).\n\nA navegação é intuitiva, partindo da configuração de premissas (Configurações), passando pela entrada de dados (Adicionar Cargas) e culminando na visão comparativa (Resultados) e o uso de modais para configurações e início de simulação impede que o usuário perca o contexto da tela principal enquanto ajusta parâmetros específicos.",
+        "en": "The Subsea Power application interface was designed to allow engineers and technical users to build simulation scenarios in a structured and progressive way.\n\nFunctioning as a Decision Support System (DSS) for subsea engineering—focused on the trade-off between different electrical architectures—the application enables users to compare the Conventional model (direct or topside transmission) with Subsea Transformer solutions (voltage step-up/step-down on the seabed) and Subsea VFDs (motor speed control at depth).\n\nThe navigation follows an intuitive flow, starting with assumption configuration (Settings), moving through data input (Add Loads), and culminating in the comparative view (Results). The use of modals for configuration and simulation initiation prevents users from losing the context of the main screen while adjusting specific parameters."
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": [
+        {
+          "title": {
+            "pt": "Adição de cargas e início da simulação",
+            "en": "Adding Loads and Starting the Simulation"
+          },
+          "text": {
+            "pt": "Esta tela representa o estado inicial da aplicação, quando ainda não existem cargas adicionadas ao cenário. O objetivo é orientar o usuário a começar o processo de modelagem da simulação.  A interface organiza o fluxo de trabalho em três etapas principais: \n1. Visualização do histórico das últimas simulações realizadas\n2. Inserção de dados das cargas\n3. Visualização das cargas adicionadas para a execução da simulação\n\nPara facilitar a análise, o layout divide a tela em duas áreas principais. À esquerda, o usuário encontra o formulário para inserir parâmetros técnicos das cargas consumidoras. À direita, é exibida a lista das cargas já adicionadas ao cenário, permitindo visualizar rapidamente os dados que compõem a simulação. Essa estrutura favorece um fluxo de trabalho claro, no qual o usuário adiciona informações, revisa os dados e então inicia a simulação.\n\nAo iniciar uma simulação, o usuário pode escolher quais os tipos de topologia ele gostaria de analisar, tornando o processo mais transparente e eficiente.",
+            "en": "This screen represents the initial state of the application, when no loads have yet been added to the scenario. Its purpose is to guide the user in starting the simulation modeling process.\n\nThe interface organizes the workflow into three main stages:\n1. Viewing the history of recent simulations\n2. Entering load data\n3. Viewing the loads added for simulation execution\n\nTo facilitate analysis, the layout divides the screen into two main areas. On the left, the user finds the form for entering technical parameters of consumer loads. On the right, a list of the loads already added to the scenario is displayed, allowing users to quickly review the data that composes the simulation. This structure supports a clear workflow in which the user adds information, reviews the data, and then starts the simulation.\n\nWhen initiating a simulation, the user can choose which topology types they would like to analyze, making the process more transparent and efficient."
+          },
+          "image": "assets/image-11.png",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Histórico de simulações",
+              "en": "Simulation history"
+            },
+            {
+              "pt": "Layout de visualização dividida",
+              "en": "Split-view layout"
+            },
+            {
+              "pt": "Formulário estruturado",
+              "en": "Structured form"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Resultados da simulação",
+            "en": "Simulation Results"
+          },
+          "text": {
+            "pt": "A tela de resultados é o produto final do sistema. Ela organiza dados complexos em uma matriz comparativa entre as três arquiteturas disponíveis: Convencional, Trafo Submarino e VFD Submarino. Os atributos da tabela estão agrupados de acordo como o contexto topside, umbilical e subsea, e sub agrupados em físicos, técnicos e financeiros. \nA linha de \"Custo Total\" é destacada em azul, direcionando o olhar do usuário imediatamente para a métrica de maior impacto na decisão.  Nessa navegação os usuários podem:\n• Verificar os resultados comparativos por carga adicionada\n• Exportar esses dados \n• Editar a simulação de maneira facilitada",
+            "en": "The results screen represents the final output of the system. It organizes complex data into a comparative matrix across the three available architectures: Conventional, Subsea Transformer, and Subsea VFD. Table attributes are grouped according to topside, umbilical, and subsea contexts, and further subdivided into physical, technical, and financial categories.\n\nThe “Total Cost” row is highlighted in blue, directing the user’s attention immediately to the metric with the greatest impact on decision-making.\n\nWithin the navigation, users can:\n• Review comparative results for each added load\n• Export the data\n• Edit the simulation if necessary"
+          },
+          "image": "assets/image-12.png",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Navegação entre cargas",
+              "en": "Load navigation"
+            },
+            {
+              "pt": "Tabela de dados estruturada",
+              "en": "Structured data table"
+            },
+            {
+              "pt": "Exportação de dados",
+              "en": "Data export"
+            },
+            {
+              "pt": "Edição da simulação",
+              "en": "Simulation editing"
+            }
+          ]
+        },
+        {
+          "title": {
+            "pt": "Configurações",
+            "en": "Settings"
+          },
+          "text": {
+            "pt": "Dentro deste modal, usuários com as permissões adequadas podem definir parâmetros operacionais da simulação que impactam diretamente os valores de custo apresentados nos resultados.\n\nO modal foi projetado para permitir que essas configurações sejam ajustadas de forma fácil e organizada, garantindo clareza e controle sobre as premissas da simulação.",
+            "en": "Within this modal, users with appropriate permissions can define operational parameters for the simulation that directly impact cost values in the results.\n\nThe modal was designed to allow these configurations to be adjusted easily and in an organized way, ensuring clarity and control over the simulation assumptions."
+          },
+          "image": "assets/image-13.png",
+          "icon": "",
+          "highlights": [
+            {
+              "pt": "Controle dos parâmetros",
+              "en": "Parameter control"
+            },
+            {
+              "pt": "Persistência de dados",
+              "en": "Data persistence"
+            }
+          ]
+        }
+      ]
+    },
+    "prototype": {
+      "enabled": true,
+      "title": {
+        "pt": "Protótipo",
+        "en": "Prototype"
+      },
+      "text": {
+        "pt": "https://www.figma.com/proto/NJnjLBftDv7B8XR4cuwBN4/Portfolio---Sarah-Castro-Nogueira?page-id=44%3A20288&node-id=852-69765&p=f&viewport=3426%2C1690%2C0.34&t=4yz5Udyfq5mrZ62c-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=852%3A69765&show-proto-sidebar=1",
+        "en": "https://www.figma.com/proto/NJnjLBftDv7B8XR4cuwBN4/Portfolio---Sarah-Castro-Nogueira?page-id=44%3A20288&node-id=852-69765&p=f&viewport=3426%2C1690%2C0.34&t=4yz5Udyfq5mrZ62c-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=852%3A69765&show-proto-sidebar=1"
+      },
+      "image": "",
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "items": []
+    },
+    "persona": {
+      "title": {
+        "pt": "",
+        "en": ""
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "items": [],
+      "enabled": false,
+      "name": {
+        "pt": "",
+        "en": ""
+      },
+      "quote": {
+        "pt": "",
+        "en": ""
+      },
+      "about": {
+        "pt": "",
+        "en": ""
+      },
+      "demographics": {
+        "pt": "",
+        "en": ""
+      },
+      "needs": {
+        "pt": "",
+        "en": ""
+      },
+      "frustrations": {
+        "pt": "",
+        "en": ""
+      }
+    },
+    "logo": {
+      "title": {
+        "pt": "",
+        "en": ""
+      },
+      "text": {
+        "pt": "",
+        "en": ""
+      },
+      "alt": {
+        "pt": "",
+        "en": ""
+      },
+      "image": "",
+      "items": [],
+      "enabled": false
+    }
+  }
+}
